@@ -1,0 +1,52 @@
+{
+	"n": 118,
+	"slug": "118-passive-pr-sens-and-pr-teritum",
+	"title": {
+		"en": "Passive: Präsens and Präteritum",
+		"ua": "Пасивний стан: Präsens і Präteritum"
+	},
+	"short": {
+		"en": "The passive shows what happens to someone or something, while the doer is less important. It is formed with werden and the Partizip II: Das Fahrrad wird repariert (The bike is being repaired). In the past it is wurde: Das Fahrrad wurde repariert (The bike was repaired). The doer can be added with von and the Dativ: von meinem Vater (by my father). It is common in news and notices.",
+		"ua": "Пасивний стан показує, що відбувається з кимось чи чимось, а виконавець дії менш важливий. Його утворюють із werden та Partizip II: «Das Fahrrad wird repariert» (велосипед ремонтують). У минулому беруть wurde: «Das Fahrrad wurde repariert» (велосипед відремонтували). Виконавця можна додати з von і Dativ: «von meinem Vater» (моїм татом). Це типова форма в новинах та оголошеннях."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "News, notices, instructions and texts about history often say what was done without naming who did it. Ukrainian does this with forms such as «міст збудували» or «міст був збудований», and German usually uses the passive with werden.",
+			"rules": "An active sentence starts from the doer: Der Koch kocht die Suppe (The cook makes the soup). The passive starts from the thing affected: Die Suppe wird gekocht (The soup is being made). The Akkusativ object of the active sentence becomes the subject in the Nominativ, and the doer either disappears or comes with von.",
+			"method": "Present passive: werden in the Präsens plus the Partizip II: ich werde gefragt, du wirst gefragt, er wird gefragt, wir werden gefragt. Past passive (Präteritum): wurde, wurdest, wurde, wurden, wurdet, wurden plus the Partizip II. The Partizip II stands at the end: Die Briefe werden heute geschrieben. von plus Dativ names the person or force that acts: von der Lehrerin, vom Nachbarn. durch plus Akkusativ names the means or cause: Das Haus wurde durch ein Feuer zerstört (The house was destroyed by a fire). A Dativ object stays in the Dativ: Mir wird geholfen (I am being helped). With modal verbs: modal verb, then at the end Partizip II and werden: Die Aufgabe muss gemacht werden (The task must be done). Negation and time words stand before the Partizip II: Der Brief wird heute nicht geschickt (The letter is not being sent today).",
+			"example": "To change an active sentence, first find the Akkusativ object and make it the subject. Then take werden in the same tense as the old verb and make it agree with the new subject. Put the Partizip II at the end. If the doer matters, add von and change the old subject to the Dativ. To check yourself, ask who does the action: if the subject does it, the sentence is not passive. In reading tasks the passive is common in notices, for example Die Kasse wird um zehn geöffnet.",
+			"mistakes": "Task: change into the passive: \"Die Schüler pflanzten zwei Bäume.\" Solution: the Akkusativ object is zwei Bäume, now the subject. The verb pflanzten is Präteritum, so we take wurden, plural. The doer die Schüler becomes von den Schülern. Answer: Zwei Bäume wurden von den Schülern gepflanzt. Try it: \"Man öffnet das Museum um neun.\" (Answer: Das Museum wird um neun geöffnet.)",
+			"practice": "Do not use sein where an action happens: Die Tür wird geöffnet describes the action, while Die Tür ist geöffnet describes the result. Do not confuse wurde (Präteritum) with würde (Konjunktiv II). Verbs with -ieren have no ge- in the Partizip II: repariert, organisiert. Verbs without an Akkusativ object, such as fahren or schlafen, do not form a passive with a subject of this kind. The word man is not a passive: Man baut eine Schule is active, though the meaning is close.",
+			"related": "The four cases (#6); Futur I and the uses of werden (#98); Präteritum: telling a story in the past (#83)"
+		},
+		"ua": {
+			"idea": "У новинах, оголошеннях, інструкціях і текстах про історію часто кажуть, що зроблено, не називаючи, хто це зробив. Українська передає це реченнями «міст збудували» або «міст був збудований», а німецька зазвичай уживає пасив із werden.",
+			"rules": "Активне речення починається з виконавця: «Der Koch kocht die Suppe» (кухар варить суп). Пасивне починається з того, на що спрямована дія: «Die Suppe wird gekocht» (суп варять). Додаток в Akkusativ активного речення стає підметом у Nominativ, а виконавець зникає або з’являється з von.",
+			"method": "Пасив Präsens: werden у теперішньому часі та Partizip II: ich werde gefragt, du wirst gefragt, er wird gefragt, wir werden gefragt. Пасив Präteritum: wurde, wurdest, wurde, wurden, wurdet, wurden та Partizip II. Partizip II стоїть у кінці: «Die Briefe werden heute geschrieben». Von з Dativ називає особу чи силу, що діє: «von der Lehrerin», «vom Nachbarn». Durch з Akkusativ називає засіб або причину: «Das Haus wurde durch ein Feuer zerstört» (будинок знищила пожежа). Додаток у Dativ залишається в Dativ: «Mir wird geholfen» (мені допомагають). З модальними дієсловами: модальне дієслово, а в кінці Partizip II та werden: «Die Aufgabe muss gemacht werden» (завдання треба виконати). Заперечення та обставини стоять перед Partizip II: «Der Brief wird heute nicht geschickt» (лист сьогодні не надсилають).",
+			"example": "Щоб перетворити активне речення, спочатку знайдіть додаток в Akkusativ і зробіть його підметом. Потім візьміть werden у тому самому часі, що й старе дієслово, та узгодьте його з новим підметом. Partizip II поставте в кінець. Якщо виконавець важливий, додайте von і поставте колишній підмет у Dativ. Щоб перевірити себе, поставте запитання «хто це робить?»: якщо підмет сам виконує дію, це не пасив. У читанні пасив часто трапляється в оголошеннях, наприклад «Die Kasse wird um zehn geöffnet».",
+			"mistakes": "Завдання: перетворіть у пасив: «Die Schüler pflanzten zwei Bäume». Розв’язання: додаток в Akkusativ zwei Bäume тепер стає підметом. Дієслово pflanzten стоїть у Präteritum, тому беремо wurden у множині. Виконавець die Schüler перетворюється на von den Schülern. Відповідь: «Zwei Bäume wurden von den Schülern gepflanzt». Спробуйте самі: «Man öffnet das Museum um neun». (Відповідь: Das Museum wird um neun geöffnet.)",
+			"practice": "Не вживайте sein там, де йдеться про дію: «Die Tür wird geöffnet» описує дію (двері відчиняють), а «Die Tür ist geöffnet» описує результат (двері відчинені). Не плутайте wurde (Präteritum) і würde (Konjunktiv II). Дієслова на -ieren не мають ge- в Partizip II: repariert, organisiert. Дієслова без додатка в Akkusativ, як-от fahren чи schlafen, не утворюють такого пасиву з підметом. Слово man не є пасивом: «Man baut eine Schule» (будують школу) граматично активне речення, хоч зміст близький.",
+			"related": "Чотири відмінки: Nominativ, Akkusativ, Dativ, Genitiv (#6); Futur I і три ролі дієслова werden (#98); Präteritum: розповідь про минуле (#83)"
+		}
+	}
+}

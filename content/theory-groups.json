@@ -1,0 +1,114 @@
+[
+	{
+		"id": "nouns-articles-and-cases",
+		"label": "Nouns, articles and cases",
+		"labelUa": "Іменник, артикль і відмінки",
+		"from": 1,
+		"to": 18
+	},
+	{
+		"id": "pronouns",
+		"label": "Pronouns",
+		"labelUa": "Займенники",
+		"from": 19,
+		"to": 30
+	},
+	{
+		"id": "adjectives-and-adverbs",
+		"label": "Adjectives and adverbs",
+		"labelUa": "Прикметник і прислівник",
+		"from": 31,
+		"to": 42
+	},
+	{
+		"id": "prepositions",
+		"label": "Prepositions",
+		"labelUa": "Прийменник",
+		"from": 51,
+		"to": 62
+	},
+	{
+		"id": "word-order-questions-and-negation",
+		"label": "Word order, questions and negation",
+		"labelUa": "Порядок слів, запитання та заперечення",
+		"from": 63,
+		"to": 74
+	},
+	{
+		"id": "present-and-past-tenses",
+		"label": "Present and past tenses",
+		"labelUa": "Теперішній і минулі часи",
+		"from": 75,
+		"to": 96
+	},
+	{
+		"id": "the-future-and-the-verb-werden",
+		"label": "The future and the verb werden",
+		"labelUa": "Майбутній час і дієслово werden",
+		"from": 97,
+		"to": 104
+	},
+	{
+		"id": "modal-verbs-and-lassen",
+		"label": "Modal verbs and lassen",
+		"labelUa": "Модальні дієслова та lassen",
+		"from": 105,
+		"to": 116
+	},
+	{
+		"id": "passive-voice",
+		"label": "Passive voice",
+		"labelUa": "Пасивний стан",
+		"from": 117,
+		"to": 126
+	},
+	{
+		"id": "konjunktiv",
+		"label": "Konjunktiv",
+		"labelUa": "Умовний спосіб (Konjunktiv)",
+		"from": 127,
+		"to": 138
+	},
+	{
+		"id": "infinitive-and-participles",
+		"label": "Infinitive and participles",
+		"labelUa": "Інфінітив і дієприкметник",
+		"from": 139,
+		"to": 150
+	},
+	{
+		"id": "subordinate-clauses-and-linking-words",
+		"label": "Subordinate clauses and linking words",
+		"labelUa": "Підрядні речення та слова-зв’язки",
+		"from": 151,
+		"to": 172
+	},
+	{
+		"id": "vocabulary-by-theme",
+		"label": "Vocabulary by theme",
+		"labelUa": "Лексика за темами",
+		"from": 173,
+		"to": 200
+	},
+	{
+		"id": "verbs-with-prepositions-set-phrases-confusing-words",
+		"label": "Verbs with prepositions, set phrases, confusing words",
+		"labelUa": "Керування дієслів, сталі вислови, слова, які легко сплутати",
+		"from": 215,
+		"to": 228
+	},
+	{
+		"id": "reading-strategies-and-text-types",
+		"label": "Reading strategies and text types",
+		"labelUa": "Стратегії читання та типи текстів",
+		"from": 237,
+		"to": 248
+	},
+	{
+		"id": "tasks-with-gaps",
+		"label": "Tasks with gaps",
+		"labelUa": "Завдання з пропусками",
+		"from": 249,
+		"to": 258
+	}
+]

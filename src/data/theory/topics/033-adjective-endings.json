@@ -1,0 +1,52 @@
+{
+	"n": 33,
+	"slug": "033-adjective-endings",
+	"title": {
+		"en": "Adjective endings",
+		"ua": "Відмінювання прикметників"
+	},
+	"short": {
+		"en": "An adjective before a noun takes an ending, an adjective after sein does not: der kleine Hund, but Der Hund ist klein (the dog is small). The ending depends on the article, the gender, the number and the case. If the article already shows the gender, the adjective takes -e or -en. If nothing shows it, the adjective shows it itself: ein neues Auto, heißer Tee.",
+		"ua": "Прикметник перед іменником отримує закінчення, а після sein ні: der kleine Hund (маленький пес), але «Der Hund ist klein» (Пес маленький). Закінчення залежить від артикля, роду, числа й відмінка. Якщо артикль уже показує рід, прикметник має -e або -en. Якщо рід нічим не показаний, це робить сам прикметник: ein neues Auto (нове авто), heißer Tee (гарячий чай)."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Endings appear in almost every German sentence with a description, and НМТ texts often leave a gap right there. Ukrainian adjectives also change with gender and case, but in German the ending also depends on which word stands before the adjective. A correct ending also helps when you read: it shows which noun the adjective belongs to and what role the group plays.",
+			"rules": "Somewhere in the noun group the gender and case must be visible. After der, die, das the article already shows them, so the adjective takes a simple ending, -e or -en. This is called the weak declension. After ein, kein, mein some forms show nothing (ein has no ending), so the adjective gives the signal itself: the mixed declension. Without an article the adjective takes almost the endings of der, die, das: the strong declension. Compare three groups with the same words: der rote Apfel, ein roter Apfel, roter Apfel (the red apple, a red apple, red apple). The masculine signal -r moves from the article to the adjective when the article cannot carry it. Two adjectives in a row get the same ending: ein kleiner schwarzer Hund.",
+			"method": "After the definite article: Nominativ singular -e (der gute Mann, die gute Frau, das gute Kind); Akkusativ masculine -en, feminine and neuter -e; Dativ, Genitiv and every plural -en. After ein, kein, mein: Nominativ -er, -e, -es (ein guter Mann, eine gute Frau, ein gutes Kind); Akkusativ -en, -e, -es; Dativ and Genitiv -en; plural after keine and meine -en. Without an article: Nominativ -er, -e, -es, plural -e; Akkusativ -en, -e, -es, plural -e; Dativ -em, -er, -em, plural -en (mit kaltem Wasser, mit großer Freude). In the Genitiv: -en, -er, -en, plural -er. The words dieser (this), jeder (every) and welcher (which) work like the definite article: dieser neue Film, jedes kleine Kind. All possessive words work like mein: dein, sein, ihr, unser, euer.",
+			"example": "Ask three questions. Which word stands before the adjective: der, ein or nothing? What are the gender and number of the noun? Which case does the verb or preposition ask for? Then take the ending. Quick check: in the Dativ after any article the ending is -en. Learn the easy part first: most places in the tables have -en. Only the Nominativ and the singular Akkusativ of feminine and neuter nouns, plus the masculine Nominativ, need special attention.",
+			"mistakes": "Task: add the ending: \"Wir besuchen unseren alt___ Freund.\" Solution: unser belongs to the mein group. Freund is masculine and singular, besuchen takes the Akkusativ. Masculine Akkusativ has -en. Answer: alten. Try it: \"Das ist ein interessant___ Buch.\" (Answer: interessantes.)",
+			"practice": "Some adjectives change their stem before an ending: hoch gives hoh- (ein hoher Turm), teuer gives teur- (ein teures Handy), dunkel gives dunkl- (ein dunkler Raum). After zwei, viele, einige the plural has -e (viele neue Bücher), but after alle it has -en (alle neuen Bücher). Do not add an ending after sein, werden or bleiben: Die Suppe bleibt warm. Do not choose the ending by the Ukrainian gender: «молоко» is neuter, but die Milch is feminine: frische Milch. Colors such as lila and rosa usually stay unchanged: ein rosa Hemd.",
+			"related": "Noun gender and articles (#2); The four cases (#6); Comparing adjectives and adverbs (#37)"
+		},
+		"ua": {
+			"idea": "Закінчення прикметників є майже в кожному німецькому реченні з описом, і в текстах НМТ пропуск часто стоїть саме тут. Українські прикметники теж змінюються за родами та відмінками, але в німецькій закінчення залежить ще й від того, яке слово стоїть перед прикметником. Під час читання закінчення теж допомагає: воно показує, до якого іменника належить прикметник і яку роль грає вся група.",
+			"rules": "У групі іменника рід і відмінок мають бути десь видимими. Після der, die, das артикль уже їх показує, тому прикметник має просте закінчення -e або -en: це слабке відмінювання. Після ein, kein, mein деякі форми нічого не показують (ein без закінчення), тож сигнал дає прикметник: мішане відмінювання. Без артикля прикметник отримує майже такі закінчення, як у der, die, das: сильне відмінювання. Порівняйте три групи з тими самими словами: der rote Apfel, ein roter Apfel, roter Apfel (червоне яблуко). Сигнал чоловічого роду -r переходить з артикля на прикметник, коли артикль не може його показати. Два прикметники поспіль мають однакове закінчення: ein kleiner schwarzer Hund (маленький чорний пес).",
+			"method": "Після означеного артикля: Nominativ однини -e (der gute Mann, die gute Frau, das gute Kind); Akkusativ чоловічого роду -en, жіночого й середнього -e; у Dativ, Genitiv і в усій множині -en. Після ein, kein, mein: Nominativ -er, -e, -es (ein guter Mann, eine gute Frau, ein gutes Kind); Akkusativ -en, -e, -es; Dativ і Genitiv -en; у множині після keine та meine -en. Без артикля: Nominativ -er, -e, -es, множина -e; Akkusativ -en, -e, -es, множина -e; Dativ -em, -er, -em, множина -en (mit kaltem Wasser, mit großer Freude). У Genitiv: -en, -er, -en, множина -er. Слова dieser (цей), jeder (кожен) і welcher (який) діють як означений артикль: dieser neue Film, jedes kleine Kind. Усі присвійні слова діють як mein: dein, sein, ihr, unser, euer.",
+			"example": "Поставте три запитання. Яке слово перед прикметником: der, ein чи жодного? Який рід і число іменника? Якого відмінка вимагає дієслово або прийменник? Потім візьміть закінчення. Швидка перевірка: у Dativ після будь-якого артикля буде -en. Спочатку запам’ятайте просте: більшість клітинок у таблицях мають -en. Особливої уваги потребують Nominativ, а також Akkusativ однини жіночого й середнього роду.",
+			"mistakes": "Завдання: додайте закінчення: «Wir besuchen unseren alt___ Freund» (Ми провідуємо нашого давнього друга). Розв’язання: unser належить до групи mein. Freund чоловічого роду в однині, besuchen вимагає Akkusativ. У чоловічому роді Akkusativ має -en. Відповідь: alten. Спробуйте самі: «Das ist ein interessant___ Buch» (Відповідь: interessantes.)",
+			"practice": "Деякі прикметники змінюють основу перед закінченням: hoch дає hoh- (ein hoher Turm), teuer дає teur- (ein teures Handy), dunkel дає dunkl- (ein dunkler Raum). Після zwei, viele, einige у множині буде -e (viele neue Bücher), а після alle буде -en (alle neuen Bücher). Не додавайте закінчення після sein, werden, bleiben: «Die Suppe bleibt warm». Не вибирайте закінчення за українським родом: «молоко» середнього роду, а die Milch жіночого: frische Milch. Кольори lila та rosa зазвичай не змінюються: ein rosa Hemd (рожева сорочка).",
+			"related": "Рід іменників і артиклі der, die, das, ein (#2); Чотири відмінки: Nominativ, Akkusativ, Dativ, Genitiv (#6); Ступені порівняння прикметників і прислівників (#37)"
+		}
+	}
+}

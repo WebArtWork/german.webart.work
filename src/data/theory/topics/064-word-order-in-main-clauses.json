@@ -1,0 +1,52 @@
+{
+	"n": 64,
+	"slug": "064-word-order-in-main-clauses",
+	"title": {
+		"en": "Word order in main clauses",
+		"ua": "Порядок слів у головному реченні"
+	},
+	"short": {
+		"en": "In a German statement the conjugated verb stands in the second position: Heute lerne ich Deutsch. The first position can hold the subject, a time, a place or an object, and then the subject moves behind the verb if it is not first. A second part of the verb goes to the very end: Ich will heute Deutsch lernen. A separable prefix also goes there: Ich stehe um sieben Uhr auf.",
+		"ua": "У німецькому розповідному реченні відмінюване дієслово стоїть на другому місці: «Heute lerne ich Deutsch» (сьогодні я вчу німецьку). Перше місце може займати підмет, час, місце чи додаток, а якщо перший не підмет, то він стає після дієслова. Друга частина присудка йде в самий кінець: «Ich will heute Deutsch lernen». Туди ж іде відокремлюваний префікс: «Ich stehe um sieben Uhr auf» (я встаю о сьомій)."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "In Ukrainian the words of a sentence can be moved rather freely: «Я сьогодні вчуся», «Сьогодні я вчуся». In German the verb has a fixed place. A sentence such as Heute ich lerne sounds clearly wrong to a German ear, although each word is correct. Word order is also checked in НМТ tasks with gaps in a text, where you choose the whole part of a sentence that fits.",
+			"rules": "A position is not one word but one part of the sentence. Am nächsten Montag is a single position. The conjugated verb, the form that agrees with the subject, always comes second in a statement. If the sentence has two verb parts, they form a frame: the conjugated part stands second, the other part stands at the end, and the other information sits between them. The first position is often used to connect the sentence with the one before it: Ich war in Lwiw. Dort habe ich viele Freunde getroffen.",
+			"method": "Frame with a modal verb: Ich muss heute lange arbeiten. Frame in the Perfekt: Wir haben gestern Pizza gegessen. Frame with a separable verb: the prefix an, auf, aus, ein, mit, fern and others goes to the end: Er ruft seine Oma an (anrufen), Sie kauft im Supermarkt ein (einkaufen). The words und, aber, oder, denn and sondern join clauses and take no position: Ich bin müde, aber ich lerne noch. Deshalb, dann and trotzdem do take the first position: Deshalb bleibe ich zu Hause. In a question with a question word the verb is second: Wann kommst du? In a yes or no question and in a request it is first: Kommst du mit? Komm bitte mit! In the middle, time usually comes before place: Ich fahre morgen nach Odesa.",
+			"example": "First find the conjugated verb and put it in the second position. Choose one part for the first position. If it is not the subject, put the subject right after the verb. Then move the infinitive, the Partizip II or the separable prefix to the end. Finally, read the sentence and count parts, not words. In a reading task with a gap, look at what stands before the gap: after a time word you need the verb first, after the subject you need the verb too, but after und or aber the order starts again.",
+			"mistakes": "Task: build a sentence that begins with Am Sonntag from the words: ich, meine Freunde, treffen, will. Solution: Am Sonntag takes the first position. The conjugated verb will comes second. The subject ich follows it. The infinitive treffen goes to the end. Answer: Am Sonntag will ich meine Freunde treffen. Try it: begin with Morgen: wir, früh, aufstehen. (Answer: Morgen stehen wir früh auf.)",
+			"practice": "Three typical mistakes: putting the subject before the verb after a time word (Gestern ich habe), leaving the infinitive or participle in the middle, and keeping the separable prefix attached (Ich aufstehe). Ja and nein take no position: Nein, ich komme nicht. This lesson is about main clauses only. Clauses with weil or dass put the verb at the end and have their own lessons. An object can also open a statement, and then the subject again follows the verb: Den Film kenne ich schon.",
+			"related": "Perfekt with haben or sein (#80); Modal verbs (#106); Clauses with weil, da, dass and ob (#152)"
+		},
+		"ua": {
+			"idea": "В українській мові слова в реченні можна переставляти досить вільно: «Я сьогодні вчуся», «Сьогодні я вчуся». У німецькій дієслово має своє тверде місце. Речення «Heute ich lerne» для німця звучить явно неправильно, хоча кожне слово в ньому правильне. Порядок слів перевіряють і в завданнях НМТ з пропусками в тексті, де треба вибрати цілу частину речення, яка підходить.",
+			"rules": "Місце в реченні займає не одне слово, а один член речення. «Am nächsten Montag» (наступного понеділка) є одним місцем. Відмінюване дієслово, тобто форма, узгоджена з підметом, у розповідному реченні завжди друге. Якщо дієслівних частин дві, вони утворюють рамку: відмінювана частина стоїть другою, інша в кінці, а решта інформації лежить між ними. Перше місце часто зв’язує речення з попереднім: «Ich war in Lwiw. Dort habe ich viele Freunde getroffen» (я був у Львові, там я зустрів багато друзів).",
+			"method": "Рамка з модальним дієсловом: «Ich muss heute lange arbeiten» (сьогодні я мушу довго працювати). Рамка в Perfekt: «Wir haben gestern Pizza gegessen» (ми вчора їли піцу). Рамка з відокремлюваним дієсловом: префікс an, auf, aus, ein, mit, fern та інші йде в кінець: «Er ruft seine Oma an» (він телефонує бабусі, anrufen), «Sie kauft im Supermarkt ein» (вона закуповується в супермаркеті, einkaufen). Слова und (і), aber (але), oder (або), denn (бо) та sondern (а) з’єднують речення й не займають місця: «Ich bin müde, aber ich lerne noch». Слова deshalb (тому), dann (потім) і trotzdem (попри це) займають перше місце: «Deshalb bleibe ich zu Hause». У запитанні з питальним словом дієслово друге: «Wann kommst du?» У запитанні на «так чи ні» та в проханні воно перше: «Kommst du mit? Komm bitte mit!» У середині речення час зазвичай стоїть перед місцем: «Ich fahre morgen nach Odesa».",
+			"example": "Спочатку знайдіть відмінюване дієслово й поставте його на друге місце. Виберіть один член речення для першого місця. Якщо це не підмет, поставте підмет одразу після дієслова. Потім перенесіть в кінець інфінітив, Partizip II або відокремлюваний префікс. Наостанок перевірте речення, рахуючи члени, а не слова. У завданні з пропуском гляньте, що стоїть перед ним: після обставини часу спершу потрібне дієслово, після підмета теж дієслово, а після und чи aber порядок починається заново.",
+			"mistakes": "Завдання: складіть речення, яке починається з «Am Sonntag», зі слів: ich, meine Freunde, treffen, will. Розв’язання: «Am Sonntag» займає перше місце. Відмінюване дієслово will стає другим. Після нього йде підмет ich. Інфінітив treffen переходить у кінець. Відповідь: «Am Sonntag will ich meine Freunde treffen» (у неділю я хочу зустрітися з друзями). Спробуйте самі: почніть зі слова Morgen: wir, früh, aufstehen. (Відповідь: Morgen stehen wir früh auf.)",
+			"practice": "Три типові помилки: ставити підмет перед дієсловом після обставини часу («Gestern ich habe»), залишати інфінітив чи дієприкметник посередині та не відокремлювати префікс («Ich aufstehe»). Слова ja і nein не займають місця: «Nein, ich komme nicht». Ця тема стосується лише головних речень. Підрядні з weil чи dass ставлять дієслово в кінець, про них є окремі теми. Речення може відкривати й додаток, тоді підмет так само йде після дієслова: «Den Film kenne ich schon» (цей фільм я вже знаю).",
+			"related": "Perfekt: haben чи sein (#80); Модальні дієслова (#106); Підрядні речення: weil, da, dass, ob (#152)"
+		}
+	}
+}

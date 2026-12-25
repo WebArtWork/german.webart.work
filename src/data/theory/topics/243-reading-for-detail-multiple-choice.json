@@ -1,0 +1,52 @@
+{
+	"n": 243,
+	"slug": "243-reading-for-detail-multiple-choice",
+	"title": {
+		"en": "Reading for detail: multiple choice",
+		"ua": "Запитання з вибором відповіді до тексту"
+	},
+	"short": {
+		"en": "In this task you read a text and choose one of several answers to each question. Find the place in the text that the question is about and compare each option with it. The right answer usually says the same thing in other words: «Er kam zu spät» (he came too late) may appear as «Er war nicht pünktlich». An option with words copied from the text can still be false.",
+		"ua": "У цьому завданні ви читаєте текст і до кожного запитання вибираєте одну з кількох відповідей. Знайдіть у тексті місце, про яке запитують, і порівняйте з ним кожен варіант. Правильна відповідь зазвичай каже те саме іншими словами: «Er kam zu spät» (він прийшов запізно) може стати «Er war nicht pünktlich» (він не був пунктуальним). Варіант зі словами з тексту все одно може бути хибним."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "The reading part of the НМТ can have a longer text with questions and several answers to each. The same careful reading helps with instructions, e-mails from a host family or rules of a camp. It is also a habit of honest reading: you check what the author really wrote before you agree or disagree. In the exam this habit protects you from quick guesses.",
+			"rules": "A right answer must be supported by the text, not by your own knowledge. The test writer usually rewrites the information with synonyms or another structure and builds wrong options from real words of the text. So you compare meaning, not words. Sometimes the answer needs two sentences: one names the event, the other its reason or result. Words like «er», «sie», «das» or «dort» point back to something, so find out to what.",
+			"method": "die Frage, die Fragen (question); die Antwort, die Antworten (answer); die Zeile, die Zeilen (line). Question words: wer (who), was (what), wann (when), wo (where), warum (why), wie (how). Paraphrases: gratis and ohne Geld, nicht oft and selten, beginnen and anfangen. Watch small words: nicht and kein (not, no), kaum (hardly), nur (only), erst (not until), schon (already), alle (all), manche (some), immer (always), nie (never). Reasons often follow weil or denn, results follow deshalb or also (so), and contrast is shown by aber and trotzdem.",
+			"example": "1) Read the question, but do not choose yet. 2) Find the place in the text: questions often follow its order. 3) Read the sentence before and after it. 4) Answer in your own words. 5) Find the option closest to your answer and reject the others: not in the text, the opposite, or true but not an answer to this question. If two options still seem possible, find the word that makes them different and look for exactly that in the text.",
+			"mistakes": "Text: «Tom wollte am Samstag angeln gehen. Weil es den ganzen Tag geregnet hat, ist er zu Hause geblieben und hat mit seiner Schwester gekocht.» Question: Warum hat Tom nicht geangelt? A) Er wollte lieber kochen. B) Das Wetter war schlecht. C) Seine Schwester war allein. Step 1: the reason stands after «weil»: rain. Step 2: «Das Wetter war schlecht» says it in other words. A and C use cooking and the sister, which only tell what happened next. Answer: B. Try it: «Nina hat erst um neun gefrühstückt.» Did she have breakfast early or late? (Answer: late.)",
+			"practice": "Students choose the option with the most familiar words. They add their own logic: something may be likely but not said. They miss «nicht» or «erst», which changes the meaning. Do not stop at every unknown word; often the sentence is clear without it. Looking for the main idea of a whole text is a different skill. A question with «nicht» asks for the one thing that does not fit, so mark this word before you choose. Manage your time: if one question is hard, answer the others first.",
+			"related": "Reading for the main idea: headings (#238); Scanning: matching situations to notices (#241); Clauses with weil, da, dass and ob (#152)"
+		},
+		"ua": {
+			"idea": "У читанні на НМТ може бути довший текст із запитаннями та кількома відповідями до кожного. Таке уважне читання потрібне й для інструкцій, листа від сім’ї, яка вас прийматиме, чи правил табору. Це також звичка уважно читати: спершу перевірити, що насправді написав автор, а вже потім робити висновки. На іспиті вона вберігає від поспішних здогадок.",
+			"rules": "Правильну відповідь має підтверджувати текст, а не ваші власні знання. Автор завдання зазвичай переказує інформацію синонімами чи іншою будовою речення, а хибні варіанти складає зі справжніх слів тексту. Тому порівнюйте зміст, а не слова. Інколи для відповіді потрібні два речення: одне називає подію, друге її причину чи наслідок. Слова «er», «sie», «das» чи «dort» вказують на щось уже назване, тож з’ясуйте, на що саме.",
+			"method": "die Frage, die Fragen (запитання); die Antwort, die Antworten (відповідь); die Zeile, die Zeilen (рядок). Питальні слова: wer (хто), was (що), wann (коли), wo (де), warum (чому), wie (як). Перефразування: gratis і ohne Geld, nicht oft і selten (рідко), beginnen і anfangen (починати). Стежте за маленькими словами: nicht і kein (не, жодний), kaum (ледве, майже не), nur (лише), erst (тільки, не раніше), schon (вже), alle (усі), manche (деякі), immer (завжди), nie (ніколи). Причину часто вводять «weil» і «denn», наслідок «deshalb» та «also» (отже), а протиставлення показують «aber» і «trotzdem».",
+			"example": "1) Прочитайте запитання, але ще не вибирайте. 2) Знайдіть місце в тексті: запитання часто йдуть за порядком тексту. 3) Прочитайте речення перед ним і після нього. 4) Дайте відповідь своїми словами. 5) Знайдіть найближчий варіант і відкиньте інші: те, чого в тексті немає, протилежне або правдиве, але не на це запитання. Якщо два варіанти все ще здаються можливими, знайдіть слово, яким вони різняться, і пошукайте в тексті саме його.",
+			"mistakes": "Текст: «Tom wollte am Samstag angeln gehen. Weil es den ganzen Tag geregnet hat, ist er zu Hause geblieben und hat mit seiner Schwester gekocht.» Запитання: Warum hat Tom nicht geangelt? A) Er wollte lieber kochen. B) Das Wetter war schlecht. C) Seine Schwester war allein. Крок 1: причина стоїть після «weil»: дощ. Крок 2: «Das Wetter war schlecht» каже це іншими словами. A і C згадують кухню та сестру, а це лише те, що було потім. Відповідь: B. Спробуйте самі: «Nina hat erst um neun gefrühstückt.» Вона поснідала рано чи пізно? (Відповідь: пізно.)",
+			"practice": "Учні вибирають варіант із найбільшою кількістю знайомих слів. Додають власну логіку: щось може бути ймовірним, але не сказаним. Пропускають «nicht» чи «erst», а вони змінюють зміст. Не зупиняйтеся на кожному незнайомому слові: часто речення зрозуміле й без нього. Пошук головної думки всього тексту є іншим умінням. Запитання зі словом «nicht» вимагає того, що не підходить, тож позначте це слово, перш ніж вибирати. Стежте за часом: якщо одне запитання важке, спершу дайте відповіді на інші.",
+			"related": "Як дібрати заголовок до тексту (#238); Як зіставити ситуацію з оголошенням (#241); Підрядні речення: weil, da, dass, ob (#152)"
+		}
+	}
+}

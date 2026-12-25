@@ -1,0 +1,63 @@
+{
+	"name": "German",
+	"title": "German | Learn it, practise it, prove it",
+	"description": "German for Ukrainian school students and the НМТ exam: {theories} lessons on grammar, words and reading, explained in Ukrainian and English, with practice.",
+	"siteUrl": "https://german.webart.work",
+	"image": "/seo/cover.jpg",
+	"logo": "/logo.svg",
+	"pages": {
+		"/theory": {
+			"title": "German theories",
+			"description": "Explore all {theories} German theories across {topics} topics, short and detailed.",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/print/short": {
+			"title": "Print short German theories",
+			"robots": "noindex, nofollow"
+		},
+		"/theory/print/full": {
+			"title": "Print full German theories",
+			"robots": "noindex, nofollow"
+		},
+		"/practice": {
+			"title": "German practice",
+			"description": "German questions on every lesson, checked instantly, with a rating that follows your progress.",
+			"image": "/seo/cover.jpg"
+		},
+		"/climb": {
+			"title": "German climb",
+			"description": "German questions matched to your rank: answer one and you climb, miss one and you drop.",
+			"image": "/seo/cover.jpg"
+		},
+		"/world": {
+			"title": "German World",
+			"description": "Walk through a hall with a room for every topic: read the theories and answer questions at the tables.",
+			"image": "/seo/cover.jpg"
+		},
+		"/privacy": {
+			"title": "Privacy policy",
+			"description": "How German handles account information and study progress.",
+			"image": "/seo/cover.jpg"
+		},
+		"/support": {
+			"title": "Support",
+			"description": "Contact the German learning platform team.",
+			"image": "/seo/cover.jpg"
+		},
+		"/licenses": {
+			"title": "Licenses and credits",
+			"description": "Software licenses and credits for German.",
+			"image": "/seo/cover.jpg"
+		},
+		"/sign-in": {
+			"title": "Sign in",
+			"robots": "noindex, nofollow",
+			"image": "/seo/cover.jpg"
+		},
+		"/profile": {
+			"title": "Your German profile",
+			"robots": "noindex, nofollow",
+			"image": "/seo/cover.jpg"
+		}
+	}
+}

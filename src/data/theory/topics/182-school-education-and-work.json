@@ -1,0 +1,52 @@
+{
+	"n": 182,
+	"slug": "182-school-education-and-work",
+	"title": {
+		"en": "School, education and work",
+		"ua": "Школа, освіта та робота"
+	},
+	"short": {
+		"en": "This topic is about learning, exams and choosing a job. Ich lerne für die Prüfung (I am studying for the exam). Meine Schwester studiert Medizin in Charkiw (my sister studies medicine at university). After school you can also get vocational training: Er macht eine Ausbildung zum Koch (he is training to be a cook). About a future job say: Ich möchte Informatikerin werden (I would like to become a computer specialist).",
+		"ua": "Ця тема про навчання, іспити та вибір роботи. «Ich lerne für die Prüfung» (я готуюся до іспиту). «Meine Schwester studiert Medizin in Charkiw» (моя сестра вивчає медицину в університеті). Після школи можна також здобути професійну підготовку: «Er macht eine Ausbildung zum Koch» (він учиться на кухаря). Про майбутню професію кажуть так: «Ich möchte Informatikerin werden» (я хотіла б стати програмісткою)."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "School and future jobs are frequent themes of НМТ reading texts: a pupil describes a school day, a student writes about an internship, a firm looks for young helpers. You need to tell apart studying at school and at university, a job and a position, passing and failing.",
+			"rules": "The words follow the path of a young person: school, exams, further education, job. German makes a clear difference: a child at school lernt, a student at a university studiert. Die Ausbildung is practical training for a profession, partly in a firm and partly in a vocational school. To name a future job use werden without an article: Er will Arzt werden.",
+			"method": "School: das Fach, die Fächer (subject), der Stundenplan (schedule), die Note, die Noten (mark), das Zeugnis, die Zeugnisse (school report, certificate), die Hausaufgaben (homework). Exams: die Prüfung, die Prüfungen; eine Prüfung bestehen, bestand, hat bestanden (to pass); durchfallen, fällt durch, fiel durch, ist durchgefallen (to fail). In Germany marks go from 1 (very good) to 6 (the worst), in Ukraine from 12 down to 1. After school: das Studium (university studies), die Ausbildung (training), das Praktikum, die Praktika (internship). Work: der Beruf, die Berufe (profession), die Stelle, die Stellen (position), sich um eine Stelle bewerben, bewirbt, bewarb, hat beworben (to apply for), verdienen (to earn), das Gehalt (salary). Qualities for work: teamfähig (good in a team), selbstständig (independent), verantwortungsbewusst (responsible), pünktlich (punctual), sorgfältig (careful).",
+			"example": "Find out where the person is on the path: at school, at university, in training or at work. Then choose the verb that goes with the noun: eine Prüfung bestehen, ein Praktikum machen, Geld verdienen, sich um eine Stelle bewerben. In descriptions of job qualities, turn the action into an adjective: someone who is never late is pünktlich. Finally, check the time: after werden comes the job, after studieren the subject.",
+			"mistakes": "Task: choose the right word. Lilia hat viel gelernt und die Prüfung ___: bestanden, beworben or verdient. Solution: with Prüfung the verb for success is bestehen. Sich bewerben is about applying for a place, and verdienen about money. Answer: bestanden. Try it: Mein Cousin ___ an der Universität Physik: studiert or besucht. (Answer: studiert.)",
+			"practice": "Bekommen means to receive, not to become: Ich bekomme eine gute Note, but Ich werde Lehrer. Die Note is a mark, while die Notiz is a short written remark. Der Beruf is the profession you have learned, die Stelle is a concrete position in a firm. Ich habe die Prüfung gemacht only says that you took it, not that you passed. Durchfallen builds the Perfekt with sein. Do not say Ich studiere for homework: say Ich lerne.",
+			"related": "Futur I and the uses of werden (#98); Infinitive with and without zu (#141); Verbs with prepositions, worauf and darauf (#216)"
+		},
+		"ua": {
+			"idea": "Школа й майбутня професія є частими темами текстів НМТ: учень описує навчальний день, студентка пише про практику, фірма шукає молодих помічників. Треба розрізняти навчання в школі й в університеті, професію і посаду, «склав» і «не склав».",
+			"rules": "Слова йдуть за шляхом молодої людини: школа, іспити, подальша освіта, робота. Німецька чітко розрізняє: школяр lernt, а студент університету studiert. Die Ausbildung означає практичну професійну підготовку, частково на підприємстві й частково в професійній школі. Майбутню професію називають із werden без артикля: «Er will Arzt werden» (він хоче стати лікарем).",
+			"method": "Школа: das Fach, die Fächer (предмет), der Stundenplan (розклад уроків), die Note, die Noten (оцінка), das Zeugnis, die Zeugnisse (табель, свідоцтво), die Hausaufgaben (домашнє завдання). Іспити: die Prüfung, die Prüfungen; eine Prüfung bestehen, bestand, hat bestanden (скласти іспит); durchfallen, fällt durch, fiel durch, ist durchgefallen (не скласти). У Німеччині оцінки йдуть від 1 (відмінно) до 6 (найгірша), в Україні від 12 до 1. Після школи: das Studium (навчання в університеті), die Ausbildung (професійна підготовка), das Praktikum, die Praktika (практика, стажування). Робота: der Beruf, die Berufe (професія), die Stelle, die Stellen (посада, робоче місце), sich um eine Stelle bewerben, bewirbt, bewarb, hat beworben (претендувати на місце), verdienen (заробляти), das Gehalt (зарплата). Якості для роботи: teamfähig (вміє працювати в команді), selbstständig (самостійний), verantwortungsbewusst (відповідальний), pünktlich (пунктуальний), sorgfältig (ретельний).",
+			"example": "З’ясуйте, на якому етапі людина: у школі, в університеті, на професійній підготовці чи на роботі. Потім виберіть дієслово, яке поєднується з іменником: eine Prüfung bestehen, ein Praktikum machen, Geld verdienen, sich um eine Stelle bewerben. В описах якостей перетворіть дію на прикметник: хто ніколи не спізнюється, той pünktlich. Наостанок перевірте: після werden стоїть назва професії, а після studieren назва фаху.",
+			"mistakes": "Завдання: виберіть слово. «Lilia hat viel gelernt und die Prüfung ___»: bestanden, beworben чи verdient. Розв’язання: зі словом Prüfung успіх означають дієсловом bestehen. Sich bewerben стосується подання на місце, а verdienen грошей. Відповідь: bestanden. Спробуйте самі: «Mein Cousin ___ an der Universität Physik»: studiert чи besucht. (Відповідь: studiert.)",
+			"practice": "Bekommen означає отримувати, а не ставати, хоч і схоже на англійське become: «Ich bekomme eine gute Note», але «Ich werde Lehrer». Die Note є оцінкою, а die Notiz короткою нотаткою. Der Beruf означає професію, якої ви навчилися, а die Stelle конкретне місце на підприємстві. «Ich habe die Prüfung gemacht» означає лише, що ви її складали, а не що склали успішно. Durchfallen утворює Perfekt із sein. Про домашню роботу не кажуть «Ich studiere», кажуть «Ich lerne».",
+			"related": "Futur I і три ролі дієслова werden (#98); Інфінітив із zu і без zu; um, ohne, statt ... zu (#141); Дієслова з прийменниками: warten auf, worauf, darauf (#216)"
+		}
+	}
+}

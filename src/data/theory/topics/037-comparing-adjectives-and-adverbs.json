@@ -1,0 +1,52 @@
+{
+	"n": 37,
+	"slug": "037-comparing-adjectives-and-adverbs",
+	"title": {
+		"en": "Comparing adjectives and adverbs",
+		"ua": "Ступені порівняння прикметників і прислівників"
+	},
+	"short": {
+		"en": "German forms the comparative with -er and the superlative with am ...sten: schnell, schneller, am schnellsten (fast, faster, fastest). Many short words also get an umlaut: alt, älter, am ältesten. Use als for a difference (Ira ist größer als ich, Ira is taller than me) and so ... wie for equality (Ira ist so groß wie du, Ira is as tall as you). Some forms are special: gut, besser, am besten.",
+		"ua": "Вищий ступінь у німецькій утворюють із -er, найвищий з am ...sten: schnell, schneller, am schnellsten (швидко, швидше, найшвидше). Багато коротких слів отримують ще й умлаут: alt, älter, am ältesten. Для різниці вживають als («Ira ist größer als ich», Іра вища за мене), для рівності so ... wie («Ira ist so groß wie du», Іра така ж висока, як ти). Є особливі форми: gut, besser, am besten."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "We compare people, prices, towns and results all the time, and reading texts often hide the answer in a comparison. Ukrainian can say «більш цікавий», but German does not build the comparative with mehr for one quality: it is interessanter. In shops, at the station and in talks about school you need these forms to choose and to give an opinion: Which ticket is cheaper? Which subject do you like best?",
+			"rules": "There are three degrees: the basic form (Positiv: klein), the comparative (Komparativ: kleiner) and the superlative (Superlativ: am kleinsten). Adjectives and adverbs have the same forms: Er läuft schneller. The comparative compares two things or groups, the superlative picks the first one among all. The superlative has two shapes. Without a noun after it, we use am with -sten: Im Juli ist es am wärmsten. Before a noun, we use the article and -ste: der wärmste Monat.",
+			"method": "Regular: -er and am ...sten. After -d, -t, -s, -ß, -z and similar sounds the superlative often has -esten: am kältesten, am heißesten, am kürzesten; but am größten. Umlaut: alt, älter; jung, jünger; warm, wärmer; kalt, kälter; lang, länger; kurz, kürzer; groß, größer; klug, klüger. No umlaut: schlank, laut, voll. Irregular: gut, besser, am besten; viel, mehr, am meisten; gern, lieber, am liebsten; hoch, höher, am höchsten; nah, näher, am nächsten. Words ending in -el and -er may lose an e: dunkel, dunkler; teuer, teurer. Difference: als. Equality: so ... wie, ebenso ... wie. Growing change: immer besser (better and better). Cheap and expensive: billig, billiger, am billigsten; teuer, teurer, am teuersten. A lower degree is expressed with weniger: Der Film ist weniger spannend als das Buch.",
+			"example": "Look at the word after the gap. If you see als, you need the comparative. If you see so before and wie after, keep the basic form. If all in a group are compared (in der Klasse, von allen), use the superlative. Before a noun the degree forms also take adjective endings: ein größeres Zimmer, der schnellste Zug. The endings are the usual ones. Watch for negation as well: nicht so teuer wie means cheaper or at most as expensive.",
+			"mistakes": "Task: choose: \"Der Zug ist (schneller / am schnellsten) als der Bus, aber das Flugzeug ist (schneller / am schnellsten).\" Solution: als follows the first gap, so we need schneller. The second part names the fastest of the three, so am schnellsten. Answer: schneller; am schnellsten. Try it: \"Tee trinke ich gern, aber Saft trinke ich noch ___.\" (Answer: lieber.)",
+			"practice": "In standard German write größer als ich, not größer wie ich, although people say it. Do not add mehr: not mehr schöner, only schöner. Mehr is used when you compare two qualities of one thing: Er ist mehr müde als krank (rather tired than ill). Remember höher from hoch, without c, and am nächsten from nah. Do not mix up gern and gut: Ich singe gern means that I like singing, and Ich singe gut means that I sing well.",
+			"related": "Adjective endings (#33); Personal and possessive pronouns (#20); The four cases (#6)"
+		},
+		"ua": {
+			"idea": "Ми постійно порівнюємо людей, ціни, міста й результати, а в текстах для читання відповідь часто захована саме в порівнянні. Українською можна сказати «більш цікавий», а в німецькій вищий ступінь однієї ознаки не утворюють зі словом mehr: правильно interessanter. У крамниці, на вокзалі й у розмові про школу ці форми потрібні, щоб вибрати й висловити думку: який квиток дешевший, який предмет вам подобається найбільше.",
+			"rules": "Є три ступені: звичайна форма (Positiv: klein), вищий (Komparativ: kleiner) і найвищий (Superlativ: am kleinsten). Прикметники й прислівники мають однакові форми: «Er läuft schneller» (Він біжить швидше). Вищим ступенем порівнюють двох або дві групи, найвищим виділяють першого серед усіх. Найвищий ступінь має дві форми. Без іменника після нього вживають am і -sten: «Im Juli ist es am wärmsten» (У липні найтепліше). Перед іменником беруть артикль і -ste: der wärmste Monat (найтепліший місяць).",
+			"method": "Правильні форми: -er та am ...sten. Після -d, -t, -s, -ß, -z та подібних звуків найвищий ступінь часто має -esten: am kältesten, am heißesten, am kürzesten; але am größten. З умлаутом: alt, älter; jung, jünger; warm, wärmer; kalt, kälter; lang, länger; kurz, kürzer; groß, größer; klug, klüger. Без умлауту: schlank, laut, voll. Особливі: gut, besser, am besten; viel, mehr, am meisten; gern, lieber, am liebsten; hoch, höher, am höchsten; nah, näher, am nächsten. Слова на -el та -er можуть втрачати e: dunkel, dunkler; teuer, teurer. Різниця: als. Рівність: so ... wie, ebenso ... wie. Поступова зміна: immer besser (дедалі краще). Дешевий і дорогий: billig, billiger, am billigsten; teuer, teurer, am teuersten. Менший ступінь виражають словом weniger: «Der Film ist weniger spannend als das Buch» (Фільм менш захопливий, ніж книжка).",
+			"example": "Подивіться, що стоїть після пропуску. Якщо там als, потрібен вищий ступінь. Якщо є so перед пропуском і wie після нього, залиште звичайну форму. Якщо порівнюють усіх у групі (in der Klasse, von allen), беріть найвищий. Перед іменником ці форми мають ще й закінчення прикметників: ein größeres Zimmer (більша кімната), der schnellste Zug (найшвидший поїзд). Закінчення звичайні. Звертайте увагу й на заперечення: nicht so teuer wie означає «не такий дорогий, як».",
+			"mistakes": "Завдання: виберіть: «Der Zug ist (schneller / am schnellsten) als der Bus, aber das Flugzeug ist (schneller / am schnellsten)». Розв’язання: після першого пропуску стоїть als, тому schneller. У другій частині йдеться про найшвидший із трьох видів транспорту, тому am schnellsten. Відповідь: schneller; am schnellsten. Спробуйте самі: «Tee trinke ich gern, aber Saft trinke ich noch ___» (Відповідь: lieber.)",
+			"practice": "У літературній німецькій пишуть größer als ich, а не größer wie ich, хоча в розмові таке чути. Не додавайте mehr: не mehr schöner, а тільки schöner. Mehr уживають, коли порівнюють дві ознаки: «Er ist mehr müde als krank» (Він радше втомлений, ніж хворий). Запам’ятайте: höher від hoch пишуть без c, а від nah найвищий ступінь am nächsten. Не плутайте gern і gut: «Ich singe gern» означає, що я люблю співати, а «Ich singe gut» означає, що я співаю добре.",
+			"related": "Відмінювання прикметників (#33); Особові та присвійні займенники (#20); Чотири відмінки: Nominativ, Akkusativ, Dativ, Genitiv (#6)"
+		}
+	}
+}

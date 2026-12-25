@@ -1,0 +1,962 @@
+[
+	{
+		"id": "w174-1",
+		"theory": 174,
+		"group": "vocabulary-by-theme",
+		"word": "die Eigenschaft, -en",
+		"translation": "риса, властивість",
+		"example": "Geduld ist eine gute *Eigenschaft*."
+	},
+	{
+		"id": "w174-2",
+		"theory": 174,
+		"group": "vocabulary-by-theme",
+		"word": "ehrlich",
+		"translation": "чесний",
+		"example": "Sei *ehrlich* und sag mir die Wahrheit."
+	},
+	{
+		"id": "w174-3",
+		"theory": 174,
+		"group": "vocabulary-by-theme",
+		"word": "zuverlässig",
+		"translation": "надійний",
+		"example": "Olha ist sehr *zuverlässig*: Was sie verspricht, das macht sie auch."
+	},
+	{
+		"id": "w174-4",
+		"theory": 174,
+		"group": "vocabulary-by-theme",
+		"word": "hilfsbereit",
+		"translation": "готовий допомогти",
+		"example": "Unser Nachbar ist sehr *hilfsbereit* und trägt uns oft die Taschen."
+	},
+	{
+		"id": "w174-5",
+		"theory": 174,
+		"group": "vocabulary-by-theme",
+		"word": "geduldig",
+		"translation": "терплячий",
+		"example": "Die Lehrerin ist *geduldig* und erklärt alles auch zum dritten Mal."
+	},
+	{
+		"id": "w174-6",
+		"theory": 174,
+		"group": "vocabulary-by-theme",
+		"word": "großzügig",
+		"translation": "щедрий",
+		"example": "Meine Tante ist *großzügig* und lädt uns immer zum Eis ein."
+	},
+	{
+		"id": "w174-7",
+		"theory": 174,
+		"group": "vocabulary-by-theme",
+		"word": "geizig",
+		"translation": "скупий",
+		"example": "Er ist so *geizig*, dass er nie etwas bezahlt."
+	},
+	{
+		"id": "w174-8",
+		"theory": 174,
+		"group": "vocabulary-by-theme",
+		"word": "fleißig",
+		"translation": "старанний",
+		"example": "Danylo ist *fleißig* und lernt jeden Tag zwei Stunden."
+	},
+	{
+		"id": "w174-9",
+		"theory": 174,
+		"group": "vocabulary-by-theme",
+		"word": "faul",
+		"translation": "лінивий",
+		"example": "Mein Kater ist *faul* und liegt den ganzen Tag auf dem Sofa."
+	},
+	{
+		"id": "w174-10",
+		"theory": 174,
+		"group": "vocabulary-by-theme",
+		"word": "schüchtern",
+		"translation": "сором’язливий",
+		"example": "Das Kind ist *schüchtern* und versteckt sich, wenn Fremde kommen."
+	},
+	{
+		"id": "w174-11",
+		"theory": 174,
+		"group": "vocabulary-by-theme",
+		"word": "neugierig",
+		"translation": "допитливий",
+		"example": "Ich bin *neugierig*: Was ist in dem Paket?"
+	},
+	{
+		"id": "w174-12",
+		"theory": 174,
+		"group": "vocabulary-by-theme",
+		"word": "bescheiden",
+		"translation": "скромний",
+		"example": "Sie ist sehr *bescheiden* und spricht nie über ihre Erfolge."
+	},
+	{
+		"id": "w174-13",
+		"theory": 174,
+		"group": "vocabulary-by-theme",
+		"word": "eingebildet",
+		"translation": "зарозумілий",
+		"example": "Er ist *eingebildet* und glaubt, dass er besser als alle anderen ist."
+	},
+	{
+		"id": "w174-14",
+		"theory": 174,
+		"group": "vocabulary-by-theme",
+		"word": "launisch",
+		"translation": "із мінливим настроєм",
+		"example": "Heute lacht sie, morgen schimpft sie: Sie ist sehr *launisch*."
+	},
+	{
+		"id": "w174-15",
+		"theory": 174,
+		"group": "vocabulary-by-theme",
+		"word": "die Geschwister",
+		"translation": "брати й сестри",
+		"example": "Ich habe zwei *Geschwister*: einen Bruder und eine Schwester."
+	},
+	{
+		"id": "w174-16",
+		"theory": 174,
+		"group": "vocabulary-by-theme",
+		"word": "die Großeltern",
+		"translation": "дідусь і бабуся",
+		"example": "Die Eltern meiner Mutter und meines Vaters sind meine *Großeltern*."
+	},
+	{
+		"id": "w174-17",
+		"theory": 174,
+		"group": "vocabulary-by-theme",
+		"word": "die Verwandten",
+		"translation": "родичі",
+		"example": "Zur Hochzeit kommen alle *Verwandten* aus Lwiw und Odesa."
+	},
+	{
+		"id": "w174-18",
+		"theory": 174,
+		"group": "vocabulary-by-theme",
+		"word": "die Freundschaft, -en",
+		"translation": "дружба",
+		"example": "Unsere *Freundschaft* begann schon im Kindergarten."
+	},
+	{
+		"id": "w174-19",
+		"theory": 174,
+		"group": "vocabulary-by-theme",
+		"word": "sich kennenlernen",
+		"translation": "познайомитися",
+		"example": "Meine Eltern möchten dich gern *kennenlernen*."
+	},
+	{
+		"id": "w174-20",
+		"theory": 174,
+		"group": "vocabulary-by-theme",
+		"word": "sich streiten",
+		"translation": "сваритися",
+		"example": "Die Brüder *streiten* sich oft um den Computer."
+	},
+	{
+		"id": "w174-21",
+		"theory": 174,
+		"group": "vocabulary-by-theme",
+		"word": "sich vertragen",
+		"translation": "миритися",
+		"example": "Gestern gab es Ärger, aber jetzt *vertragen* wir uns wieder."
+	},
+	{
+		"id": "w174-22",
+		"theory": 174,
+		"group": "vocabulary-by-theme",
+		"word": "sich entschuldigen",
+		"translation": "перепрошувати",
+		"example": "Du warst unhöflich, du solltest dich bei ihr *entschuldigen*."
+	},
+	{
+		"id": "w174-23",
+		"theory": 174,
+		"group": "vocabulary-by-theme",
+		"word": "vertrauen",
+		"translation": "довіряти",
+		"example": "Ich erzähle dir mein Geheimnis, weil ich dir *vertraue*."
+	},
+	{
+		"id": "w174-24",
+		"theory": 174,
+		"group": "vocabulary-by-theme",
+		"word": "verheiratet",
+		"translation": "одружений, заміжня",
+		"example": "Mein Onkel ist seit zehn Jahren *verheiratet*."
+	},
+	{
+		"id": "w178-1",
+		"theory": 178,
+		"group": "vocabulary-by-theme",
+		"word": "die Gesundheit",
+		"translation": "здоров’я",
+		"example": "Rauchen ist sehr schlecht für die *Gesundheit*."
+	},
+	{
+		"id": "w178-2",
+		"theory": 178,
+		"group": "vocabulary-by-theme",
+		"word": "gesund",
+		"translation": "здоровий, корисний",
+		"example": "Äpfel und Karotten sind *gesund*."
+	},
+	{
+		"id": "w178-3",
+		"theory": 178,
+		"group": "vocabulary-by-theme",
+		"word": "das Obst",
+		"translation": "фрукти",
+		"example": "Äpfel, Birnen und Bananen sind *Obst*."
+	},
+	{
+		"id": "w178-4",
+		"theory": 178,
+		"group": "vocabulary-by-theme",
+		"word": "das Gemüse",
+		"translation": "овочі",
+		"example": "Tomaten, Gurken und Zwiebeln sind *Gemüse*."
+	},
+	{
+		"id": "w178-5",
+		"theory": 178,
+		"group": "vocabulary-by-theme",
+		"word": "das Getränk, -e",
+		"translation": "напій",
+		"example": "Mein liebstes *Getränk* ist Apfelsaft."
+	},
+	{
+		"id": "w178-6",
+		"theory": 178,
+		"group": "vocabulary-by-theme",
+		"word": "das Frühstück",
+		"translation": "сніданок",
+		"example": "Zum *Frühstück* esse ich morgens Müsli."
+	},
+	{
+		"id": "w178-7",
+		"theory": 178,
+		"group": "vocabulary-by-theme",
+		"word": "sich ernähren",
+		"translation": "харчуватися",
+		"example": "Wer sich nur von Pommes *ernährt*, lebt nicht gesund."
+	},
+	{
+		"id": "w178-8",
+		"theory": 178,
+		"group": "vocabulary-by-theme",
+		"word": "verzichten",
+		"translation": "відмовлятися",
+		"example": "Im März will ich auf Schokolade *verzichten*."
+	},
+	{
+		"id": "w178-9",
+		"theory": 178,
+		"group": "vocabulary-by-theme",
+		"word": "satt",
+		"translation": "ситий",
+		"example": "Nein danke, ich bin schon *satt*."
+	},
+	{
+		"id": "w178-10",
+		"theory": 178,
+		"group": "vocabulary-by-theme",
+		"word": "der Durst",
+		"translation": "спрага",
+		"example": "Nach dem Lauf habe ich großen *Durst* und trinke viel Wasser."
+	},
+	{
+		"id": "w178-11",
+		"theory": 178,
+		"group": "vocabulary-by-theme",
+		"word": "die Bewegung",
+		"translation": "рух",
+		"example": "Du sitzt zu viel, du brauchst mehr *Bewegung*."
+	},
+	{
+		"id": "w178-12",
+		"theory": 178,
+		"group": "vocabulary-by-theme",
+		"word": "trainieren",
+		"translation": "тренуватися",
+		"example": "Die Schwimmer *trainieren* jeden Morgen im Becken."
+	},
+	{
+		"id": "w178-13",
+		"theory": 178,
+		"group": "vocabulary-by-theme",
+		"word": "die Mannschaft, -en",
+		"translation": "команда",
+		"example": "Unsere *Mannschaft* hat elf Spieler."
+	},
+	{
+		"id": "w178-14",
+		"theory": 178,
+		"group": "vocabulary-by-theme",
+		"word": "der Verein, -e",
+		"translation": "клуб, товариство",
+		"example": "Mein Bruder ist Mitglied in einem *Verein* für Tischtennis."
+	},
+	{
+		"id": "w178-15",
+		"theory": 178,
+		"group": "vocabulary-by-theme",
+		"word": "gewinnen",
+		"translation": "вигравати",
+		"example": "Wir wollen das Spiel unbedingt *gewinnen* und den Pokal holen."
+	},
+	{
+		"id": "w178-16",
+		"theory": 178,
+		"group": "vocabulary-by-theme",
+		"word": "verlieren",
+		"translation": "програвати",
+		"example": "Wenn wir wieder *verlieren*, scheiden wir aus dem Turnier aus."
+	},
+	{
+		"id": "w178-17",
+		"theory": 178,
+		"group": "vocabulary-by-theme",
+		"word": "die Erkältung, -en",
+		"translation": "застуда",
+		"example": "Wegen meiner *Erkältung* niese ich dauernd."
+	},
+	{
+		"id": "w178-18",
+		"theory": 178,
+		"group": "vocabulary-by-theme",
+		"word": "das Fieber",
+		"translation": "жар, гарячка",
+		"example": "Das Thermometer zeigt 39 Grad: Du hast *Fieber*."
+	},
+	{
+		"id": "w178-19",
+		"theory": 178,
+		"group": "vocabulary-by-theme",
+		"word": "der Husten",
+		"translation": "кашель",
+		"example": "Gegen den *Husten* trinke ich Tee mit Honig."
+	},
+	{
+		"id": "w178-20",
+		"theory": 178,
+		"group": "vocabulary-by-theme",
+		"word": "die Kopfschmerzen",
+		"translation": "головний біль",
+		"example": "Die Musik ist so laut, dass ich *Kopfschmerzen* bekomme."
+	},
+	{
+		"id": "w178-21",
+		"theory": 178,
+		"group": "vocabulary-by-theme",
+		"word": "der Arzt, die Ärzte",
+		"translation": "лікар",
+		"example": "Der *Arzt* untersucht den Patienten."
+	},
+	{
+		"id": "w178-22",
+		"theory": 178,
+		"group": "vocabulary-by-theme",
+		"word": "das Medikament, -e",
+		"translation": "ліки",
+		"example": "Nehmen Sie dieses *Medikament* dreimal am Tag."
+	},
+	{
+		"id": "w178-23",
+		"theory": 178,
+		"group": "vocabulary-by-theme",
+		"word": "die Apotheke, -n",
+		"translation": "аптека",
+		"example": "Die Tabletten bekommst du in der *Apotheke*."
+	},
+	{
+		"id": "w178-24",
+		"theory": 178,
+		"group": "vocabulary-by-theme",
+		"word": "sich erholen",
+		"translation": "відпочивати, відновлювати сили",
+		"example": "Nach der Krankheit muss er sich noch ein paar Tage *erholen*."
+	},
+	{
+		"id": "w182-1",
+		"theory": 182,
+		"group": "vocabulary-by-theme",
+		"word": "das Fach, die Fächer",
+		"translation": "навчальний предмет",
+		"example": "Mathematik ist mein liebstes *Fach*."
+	},
+	{
+		"id": "w182-2",
+		"theory": 182,
+		"group": "vocabulary-by-theme",
+		"word": "der Stundenplan, die Stundenpläne",
+		"translation": "розклад уроків",
+		"example": "Laut *Stundenplan* haben wir am Montag zuerst Deutsch."
+	},
+	{
+		"id": "w182-3",
+		"theory": 182,
+		"group": "vocabulary-by-theme",
+		"word": "die Hausaufgabe, -n",
+		"translation": "домашнє завдання",
+		"example": "Nach der Schule mache ich zu Hause meine *Hausaufgaben*."
+	},
+	{
+		"id": "w182-4",
+		"theory": 182,
+		"group": "vocabulary-by-theme",
+		"word": "die Note, -n",
+		"translation": "оцінка",
+		"example": "Für den Aufsatz habe ich die *Note* 1 bekommen."
+	},
+	{
+		"id": "w182-5",
+		"theory": 182,
+		"group": "vocabulary-by-theme",
+		"word": "das Zeugnis, -se",
+		"translation": "табель, свідоцтво",
+		"example": "Am Ende des Schuljahres bekommt jeder ein *Zeugnis*."
+	},
+	{
+		"id": "w182-6",
+		"theory": 182,
+		"group": "vocabulary-by-theme",
+		"word": "die Prüfung, -en",
+		"translation": "іспит",
+		"example": "Morgen habe ich eine schwere *Prüfung* in Chemie."
+	},
+	{
+		"id": "w182-7",
+		"theory": 182,
+		"group": "vocabulary-by-theme",
+		"word": "bestehen",
+		"translation": "скласти (іспит)",
+		"example": "Er will die Prüfung unbedingt *bestehen*."
+	},
+	{
+		"id": "w182-8",
+		"theory": 182,
+		"group": "vocabulary-by-theme",
+		"word": "durchfallen",
+		"translation": "не скласти (іспит)",
+		"example": "Wer nicht lernt, kann bei der Prüfung *durchfallen*."
+	},
+	{
+		"id": "w182-9",
+		"theory": 182,
+		"group": "vocabulary-by-theme",
+		"word": "studieren",
+		"translation": "навчатися в університеті",
+		"example": "Nach dem Abitur will sie in Heidelberg Geschichte *studieren*."
+	},
+	{
+		"id": "w182-10",
+		"theory": 182,
+		"group": "vocabulary-by-theme",
+		"word": "die Ausbildung, -en",
+		"translation": "професійна підготовка",
+		"example": "Er macht eine *Ausbildung* zum Bäcker."
+	},
+	{
+		"id": "w182-11",
+		"theory": 182,
+		"group": "vocabulary-by-theme",
+		"word": "das Praktikum, die Praktika",
+		"translation": "практика, стажування",
+		"example": "In den Ferien mache ich ein *Praktikum* bei einer Zeitung."
+	},
+	{
+		"id": "w182-12",
+		"theory": 182,
+		"group": "vocabulary-by-theme",
+		"word": "der Beruf, -e",
+		"translation": "професія",
+		"example": "Mein Vater ist Elektriker von *Beruf*."
+	},
+	{
+		"id": "w182-13",
+		"theory": 182,
+		"group": "vocabulary-by-theme",
+		"word": "die Stelle, -n",
+		"translation": "посада, робоче місце",
+		"example": "Sie sucht eine neue *Stelle* als Sekretärin."
+	},
+	{
+		"id": "w182-14",
+		"theory": 182,
+		"group": "vocabulary-by-theme",
+		"word": "sich bewerben",
+		"translation": "подавати заявку на місце",
+		"example": "Du kannst dich bis Freitag um den Ferienjob *bewerben*."
+	},
+	{
+		"id": "w182-15",
+		"theory": 182,
+		"group": "vocabulary-by-theme",
+		"word": "der Lebenslauf, die Lebensläufe",
+		"translation": "резюме, автобіографія",
+		"example": "Im *Lebenslauf* stehen meine Schulen und Praktika."
+	},
+	{
+		"id": "w182-16",
+		"theory": 182,
+		"group": "vocabulary-by-theme",
+		"word": "die Erfahrung, -en",
+		"translation": "досвід",
+		"example": "Ich habe noch keine *Erfahrung* mit dieser Arbeit."
+	},
+	{
+		"id": "w182-17",
+		"theory": 182,
+		"group": "vocabulary-by-theme",
+		"word": "verdienen",
+		"translation": "заробляти",
+		"example": "Als Kellner kann man in den Ferien Geld *verdienen*."
+	},
+	{
+		"id": "w182-18",
+		"theory": 182,
+		"group": "vocabulary-by-theme",
+		"word": "das Gehalt, die Gehälter",
+		"translation": "зарплата",
+		"example": "Das *Gehalt* wird am Monatsende auf mein Konto überwiesen."
+	},
+	{
+		"id": "w182-19",
+		"theory": 182,
+		"group": "vocabulary-by-theme",
+		"word": "teamfähig",
+		"translation": "здатний працювати в команді",
+		"example": "Wer *teamfähig* ist, arbeitet gut mit Kollegen zusammen."
+	},
+	{
+		"id": "w182-20",
+		"theory": 182,
+		"group": "vocabulary-by-theme",
+		"word": "selbstständig",
+		"translation": "самостійний",
+		"example": "Sie arbeitet *selbstständig* und braucht keine Hilfe."
+	},
+	{
+		"id": "w182-21",
+		"theory": 182,
+		"group": "vocabulary-by-theme",
+		"word": "verantwortungsbewusst",
+		"translation": "відповідальний",
+		"example": "Als Babysitter muss man *verantwortungsbewusst* sein."
+	},
+	{
+		"id": "w182-22",
+		"theory": 182,
+		"group": "vocabulary-by-theme",
+		"word": "pünktlich",
+		"translation": "пунктуальний",
+		"example": "Der Unterricht beginnt um acht, sei bitte *pünktlich*."
+	},
+	{
+		"id": "w182-23",
+		"theory": 182,
+		"group": "vocabulary-by-theme",
+		"word": "sorgfältig",
+		"translation": "ретельний",
+		"example": "Lies den Vertrag *sorgfältig*, damit du nichts übersiehst."
+	},
+	{
+		"id": "w182-24",
+		"theory": 182,
+		"group": "vocabulary-by-theme",
+		"word": "der Unterricht",
+		"translation": "уроки, заняття",
+		"example": "Heute fällt der *Unterricht* aus, weil die Lehrerin krank ist."
+	},
+	{
+		"id": "w187-1",
+		"theory": 187,
+		"group": "vocabulary-by-theme",
+		"word": "die Fahrkarte, -n",
+		"translation": "квиток на проїзд",
+		"example": "Ich habe die *Fahrkarte* online gekauft."
+	},
+	{
+		"id": "w187-2",
+		"theory": 187,
+		"group": "vocabulary-by-theme",
+		"word": "der Fahrplan, die Fahrpläne",
+		"translation": "розклад руху",
+		"example": "Laut *Fahrplan* kommt der Bus alle zehn Minuten."
+	},
+	{
+		"id": "w187-3",
+		"theory": 187,
+		"group": "vocabulary-by-theme",
+		"word": "das Gleis, -e",
+		"translation": "колія",
+		"example": "Der Zug nach Hamburg fährt von *Gleis* 7 ab."
+	},
+	{
+		"id": "w187-4",
+		"theory": 187,
+		"group": "vocabulary-by-theme",
+		"word": "die Abfahrt, -en",
+		"translation": "відправлення",
+		"example": "Die *Abfahrt* ist um 8 Uhr, die Ankunft um 12 Uhr."
+	},
+	{
+		"id": "w187-5",
+		"theory": 187,
+		"group": "vocabulary-by-theme",
+		"word": "die Ankunft",
+		"translation": "прибуття",
+		"example": "Nach meiner *Ankunft* in Odesa rufe ich dich an."
+	},
+	{
+		"id": "w187-6",
+		"theory": 187,
+		"group": "vocabulary-by-theme",
+		"word": "die Verspätung, -en",
+		"translation": "запізнення",
+		"example": "Der Zug hat zwanzig Minuten *Verspätung*."
+	},
+	{
+		"id": "w187-7",
+		"theory": 187,
+		"group": "vocabulary-by-theme",
+		"word": "umsteigen",
+		"translation": "робити пересадку",
+		"example": "In Köln müssen wir in einen anderen Zug *umsteigen*."
+	},
+	{
+		"id": "w187-8",
+		"theory": 187,
+		"group": "vocabulary-by-theme",
+		"word": "einsteigen",
+		"translation": "сідати в транспорт",
+		"example": "Der Bus ist da, wir können *einsteigen* und losfahren."
+	},
+	{
+		"id": "w187-9",
+		"theory": 187,
+		"group": "vocabulary-by-theme",
+		"word": "aussteigen",
+		"translation": "виходити з транспорту",
+		"example": "Wir sind am Ziel, hier müssen wir *aussteigen*."
+	},
+	{
+		"id": "w187-10",
+		"theory": 187,
+		"group": "vocabulary-by-theme",
+		"word": "verpassen",
+		"translation": "не встигнути (на транспорт)",
+		"example": "Beeil dich, sonst *verpassen* wir den Bus!"
+	},
+	{
+		"id": "w187-11",
+		"theory": 187,
+		"group": "vocabulary-by-theme",
+		"word": "die Haltestelle, -n",
+		"translation": "зупинка",
+		"example": "Die Straßenbahn hält an jeder *Haltestelle*."
+	},
+	{
+		"id": "w187-12",
+		"theory": 187,
+		"group": "vocabulary-by-theme",
+		"word": "der Flughafen, die Flughäfen",
+		"translation": "аеропорт",
+		"example": "Das Flugzeug landet auf dem *Flughafen* in Frankfurt."
+	},
+	{
+		"id": "w187-13",
+		"theory": 187,
+		"group": "vocabulary-by-theme",
+		"word": "die Unterkunft, die Unterkünfte",
+		"translation": "житло на час поїздки",
+		"example": "Wir suchen noch eine billige *Unterkunft* für die Nacht."
+	},
+	{
+		"id": "w187-14",
+		"theory": 187,
+		"group": "vocabulary-by-theme",
+		"word": "buchen",
+		"translation": "бронювати",
+		"example": "Du solltest das Hotel früh *buchen*, im Sommer ist alles voll."
+	},
+	{
+		"id": "w187-15",
+		"theory": 187,
+		"group": "vocabulary-by-theme",
+		"word": "das Einzelzimmer, -",
+		"translation": "одномісний номер",
+		"example": "Ich reise allein und brauche nur ein *Einzelzimmer*."
+	},
+	{
+		"id": "w187-16",
+		"theory": 187,
+		"group": "vocabulary-by-theme",
+		"word": "das Doppelzimmer, -",
+		"translation": "двомісний номер",
+		"example": "Meine Eltern haben ein *Doppelzimmer* mit zwei Betten genommen."
+	},
+	{
+		"id": "w187-17",
+		"theory": 187,
+		"group": "vocabulary-by-theme",
+		"word": "das Gepäck",
+		"translation": "багаж",
+		"example": "Mein *Gepäck* besteht aus einem Koffer und einem Rucksack."
+	},
+	{
+		"id": "w187-18",
+		"theory": 187,
+		"group": "vocabulary-by-theme",
+		"word": "der Koffer, -",
+		"translation": "валіза",
+		"example": "Ich packe meine Kleidung in den *Koffer*."
+	},
+	{
+		"id": "w187-19",
+		"theory": 187,
+		"group": "vocabulary-by-theme",
+		"word": "die Rezeption, -en",
+		"translation": "рецепція",
+		"example": "Den Zimmerschlüssel bekommen Sie an der *Rezeption*."
+	},
+	{
+		"id": "w187-20",
+		"theory": 187,
+		"group": "vocabulary-by-theme",
+		"word": "die Ampel, -n",
+		"translation": "світлофор",
+		"example": "Die *Ampel* ist rot, wir müssen warten."
+	},
+	{
+		"id": "w187-21",
+		"theory": 187,
+		"group": "vocabulary-by-theme",
+		"word": "die Kreuzung, -en",
+		"translation": "перехрестя",
+		"example": "An der *Kreuzung* treffen sich zwei Straßen."
+	},
+	{
+		"id": "w187-22",
+		"theory": 187,
+		"group": "vocabulary-by-theme",
+		"word": "abbiegen",
+		"translation": "повертати (на дорозі)",
+		"example": "An der Apotheke musst du rechts *abbiegen*."
+	},
+	{
+		"id": "w187-23",
+		"theory": 187,
+		"group": "vocabulary-by-theme",
+		"word": "geradeaus",
+		"translation": "прямо",
+		"example": "Fahren Sie immer *geradeaus*, nicht links und nicht rechts."
+	},
+	{
+		"id": "w187-24",
+		"theory": 187,
+		"group": "vocabulary-by-theme",
+		"word": "zu Fuß",
+		"translation": "пішки",
+		"example": "Es ist nicht weit, wir gehen *zu Fuß*."
+	},
+	{
+		"id": "w191-1",
+		"theory": 191,
+		"group": "vocabulary-by-theme",
+		"word": "die Umwelt",
+		"translation": "довкілля",
+		"example": "Plastikmüll ist schlecht für die *Umwelt*."
+	},
+	{
+		"id": "w191-2",
+		"theory": 191,
+		"group": "vocabulary-by-theme",
+		"word": "der Umweltschutz",
+		"translation": "охорона довкілля",
+		"example": "Unsere Gruppe für *Umweltschutz* sammelt Müll im Wald."
+	},
+	{
+		"id": "w191-3",
+		"theory": 191,
+		"group": "vocabulary-by-theme",
+		"word": "die Wettervorhersage, -n",
+		"translation": "прогноз погоди",
+		"example": "Laut *Wettervorhersage* wird es morgen sonnig."
+	},
+	{
+		"id": "w191-4",
+		"theory": 191,
+		"group": "vocabulary-by-theme",
+		"word": "der Nebel, -",
+		"translation": "туман",
+		"example": "Bei dichtem *Nebel* sieht man die Straße kaum."
+	},
+	{
+		"id": "w191-5",
+		"theory": 191,
+		"group": "vocabulary-by-theme",
+		"word": "das Gewitter, -",
+		"translation": "гроза",
+		"example": "Bei einem *Gewitter* blitzt und donnert es."
+	},
+	{
+		"id": "w191-6",
+		"theory": 191,
+		"group": "vocabulary-by-theme",
+		"word": "der Blitz, -e",
+		"translation": "блискавка",
+		"example": "Ein *Blitz* hat in den alten Baum eingeschlagen."
+	},
+	{
+		"id": "w191-7",
+		"theory": 191,
+		"group": "vocabulary-by-theme",
+		"word": "der Sturm, die Stürme",
+		"translation": "буря",
+		"example": "Der *Sturm* hat viele Dächer beschädigt."
+	},
+	{
+		"id": "w191-8",
+		"theory": 191,
+		"group": "vocabulary-by-theme",
+		"word": "bewölkt",
+		"translation": "хмарний",
+		"example": "Heute ist der Himmel *bewölkt*, man sieht die Sonne nicht."
+	},
+	{
+		"id": "w191-9",
+		"theory": 191,
+		"group": "vocabulary-by-theme",
+		"word": "schneien",
+		"translation": "іти (про сніг)",
+		"example": "Im Januar kann es tagelang *schneien*, dann ist alles weiß."
+	},
+	{
+		"id": "w191-10",
+		"theory": 191,
+		"group": "vocabulary-by-theme",
+		"word": "das Hochwasser, -",
+		"translation": "повінь",
+		"example": "Nach dem Tauwetter gab es am Fluss *Hochwasser*."
+	},
+	{
+		"id": "w191-11",
+		"theory": 191,
+		"group": "vocabulary-by-theme",
+		"word": "die Dürre, -n",
+		"translation": "посуха",
+		"example": "Wegen der *Dürre* ist die ganze Ernte vertrocknet."
+	},
+	{
+		"id": "w191-12",
+		"theory": 191,
+		"group": "vocabulary-by-theme",
+		"word": "der Waldbrand, die Waldbrände",
+		"translation": "лісова пожежа",
+		"example": "Ein weggeworfenes Streichholz kann einen *Waldbrand* auslösen."
+	},
+	{
+		"id": "w191-13",
+		"theory": 191,
+		"group": "vocabulary-by-theme",
+		"word": "das Erdbeben, -",
+		"translation": "землетрус",
+		"example": "Beim *Erdbeben* haben die Häuser gewackelt."
+	},
+	{
+		"id": "w191-14",
+		"theory": 191,
+		"group": "vocabulary-by-theme",
+		"word": "die Luftverschmutzung",
+		"translation": "забруднення повітря",
+		"example": "Fabriken und Autos sind Ursachen der *Luftverschmutzung*."
+	},
+	{
+		"id": "w191-15",
+		"theory": 191,
+		"group": "vocabulary-by-theme",
+		"word": "die Abgase",
+		"translation": "вихлопні гази",
+		"example": "Die *Abgase* der Autos stinken."
+	},
+	{
+		"id": "w191-16",
+		"theory": 191,
+		"group": "vocabulary-by-theme",
+		"word": "der Müll",
+		"translation": "сміття",
+		"example": "Bring bitte den *Müll* raus, der Eimer ist voll."
+	},
+	{
+		"id": "w191-17",
+		"theory": 191,
+		"group": "vocabulary-by-theme",
+		"word": "trennen",
+		"translation": "сортувати, розділяти",
+		"example": "In Deutschland muss man Papier, Glas und Bioabfall *trennen*."
+	},
+	{
+		"id": "w191-18",
+		"theory": 191,
+		"group": "vocabulary-by-theme",
+		"word": "wegwerfen",
+		"translation": "викидати",
+		"example": "Alte Zeitungen kannst du ruhig *wegwerfen*, niemand braucht sie mehr."
+	},
+	{
+		"id": "w191-19",
+		"theory": 191,
+		"group": "vocabulary-by-theme",
+		"word": "schützen",
+		"translation": "охороняти",
+		"example": "Wir müssen seltene Tiere *schützen*, damit sie nicht aussterben."
+	},
+	{
+		"id": "w191-20",
+		"theory": 191,
+		"group": "vocabulary-by-theme",
+		"word": "sparen",
+		"translation": "заощаджувати",
+		"example": "Wir wollen Strom *sparen* und machen das Licht aus."
+	},
+	{
+		"id": "w191-21",
+		"theory": 191,
+		"group": "vocabulary-by-theme",
+		"word": "verschwenden",
+		"translation": "марнувати",
+		"example": "Lass das Wasser nicht laufen, du sollst es nicht *verschwenden*."
+	},
+	{
+		"id": "w191-22",
+		"theory": 191,
+		"group": "vocabulary-by-theme",
+		"word": "verschmutzen",
+		"translation": "забруднювати",
+		"example": "Öl aus alten Schiffen kann das Meer *verschmutzen*."
+	},
+	{
+		"id": "w191-23",
+		"theory": 191,
+		"group": "vocabulary-by-theme",
+		"word": "recyceln",
+		"translation": "переробляти (відходи)",
+		"example": "Alte Glasflaschen kann man *recyceln* und daraus neue machen."
+	},
+	{
+		"id": "w191-24",
+		"theory": 191,
+		"group": "vocabulary-by-theme",
+		"word": "pflanzen",
+		"translation": "садити",
+		"example": "Im Herbst wollen wir im Garten einen Apfelbaum *pflanzen*."
+	}
+]

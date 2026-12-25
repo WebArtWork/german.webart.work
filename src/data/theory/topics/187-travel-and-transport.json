@@ -1,0 +1,52 @@
+{
+	"n": 187,
+	"slug": "187-travel-and-transport",
+	"title": {
+		"en": "Travel and transport",
+		"ua": "Подорожі та транспорт"
+	},
+	"short": {
+		"en": "This topic helps you travel: buy a ticket, find the platform, change trains, book a room and ask the way. Eine Fahrkarte nach Lwiw, hin und zurück, bitte (a return ticket to Lviv, please). Der Zug hat zwanzig Minuten Verspätung (the train is twenty minutes late). In town people often ask: Wie komme ich zum Bahnhof? (how do I get to the station?). A typical answer is: Gehen Sie geradeaus und dann links.",
+		"ua": "Ця тема допомагає подорожувати: купити квиток, знайти колію, пересісти, забронювати номер і спитати дорогу. «Eine Fahrkarte nach Lwiw, hin und zurück, bitte» (квиток до Львова туди й назад, будь ласка). «Der Zug hat zwanzig Minuten Verspätung» (поїзд запізнюється на двадцять хвилин). У місті часто питають: «Wie komme ich zum Bahnhof?» (як дістатися вокзалу?). Типова відповідь: «Gehen Sie geradeaus und dann links»."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Announcements, notices, schedules and messages about trips are common in НМТ reading tasks. A traveler who misses one word, such as ausfallen or umsteigen, can end up in the wrong place. These words also help on a school trip to a German town.",
+			"rules": "A trip has stages: you plan and book, go to the station or airport, get on, change, get off, find your hotel and your way in town. Verbs with separable prefixes are important here: einsteigen (get on), aussteigen (get off), umsteigen (change). In a main clause the prefix goes to the end: Wir steigen in Kyjiw um. Means of transport take mit plus Dativ: mit dem Bus, mit der U-Bahn. On foot is zu Fuß.",
+			"method": "Tickets and station: die Fahrkarte (ticket), die Hinfahrt und die Rückfahrt (journey there and back), der Fahrplan (schedule), das Gleis, die Gleise (track, platform), die Abfahrt (departure), die Ankunft (arrival), die Verspätung (delay). Movement: abfahren, fährt ab, fuhr ab, ist abgefahren; ankommen, kam an, ist angekommen; umsteigen, stieg um, ist umgestiegen; den Zug verpassen (to miss the train). Hotel: die Unterkunft (place to stay), das Einzelzimmer (single room), das Doppelzimmer (double room), die Rezeption, buchen (to book), das Gepäck (baggage), der Koffer, die Koffer (suitcase). In town: die Haltestelle (stop), die Ampel (traffic lights), die Kreuzung (crossroads), abbiegen, bog ab, ist abgebogen (to turn), geradeaus (straight on), links, rechts.",
+			"example": "First ask where the speaker is: at a ticket desk, on a platform, in a train, at a hotel or in the street. Then look for the key facts: time, track number, price, direction. In directions follow the order of the words zuerst, dann and danach. With a separable verb always read the end of the sentence.",
+			"mistakes": "Task: choose the right word. Der Zug nach Odesa fährt heute nicht von Gleis 2, sondern von Gleis 5. Was ändert sich? die Abfahrtszeit, der Bahnsteig or das Ziel. Solution: only the number of the track is different. The time and the destination are not mentioned as new. Answer: der Bahnsteig. Try it: In München müssen wir ___, denn es gibt keinen direkten Zug: umsteigen or aussehen. (Answer: umsteigen.)",
+			"practice": "Say mit dem Zug fahren, not mit dem Zug gehen: gehen means to go on foot. Ankommen takes in or an plus Dativ, not nach: Wir kommen in Berlin an. Der Bahnhof is the station, die Haltestelle is a bus or tram stop. Verpassen is for trains and buses, and vergessen means to forget. Die Fahrkarte is for trains and buses, die Eintrittskarte for a museum or a concert. Das Gepäck has no plural.",
+			"related": "Prepositions with the accusative or the dative (#52); Two-way prepositions: wo or wohin (#54); Perfekt with haben or sein (#80)"
+		},
+		"ua": {
+			"idea": "Оголошення, таблички, розклади й повідомлення про поїздки часто трапляються в завданнях НМТ на читання. Пропустивши одне слово, наприклад ausfallen (скасовуватися) чи umsteigen, мандрівник може опинитися не там. Ці слова стануть у пригоді й під час шкільної поїздки до німецького міста.",
+			"rules": "Подорож має етапи: планування й бронювання, дорога на вокзал чи в аеропорт, посадка, пересадка, вихід, готель і шлях містом. Тут важливі дієслова з відокремлюваними префіксами: einsteigen (сідати в транспорт), aussteigen (виходити), umsteigen (пересідати). У головному реченні префікс стоїть наприкінці: «Wir steigen in Kyjiw um» (ми пересідаємо в Києві). Про транспорт кажуть із mit і Dativ: mit dem Bus, mit der U-Bahn. Пішки буде zu Fuß.",
+			"method": "Квитки й вокзал: die Fahrkarte (квиток), die Hinfahrt і die Rückfahrt (поїздка туди й назад), der Fahrplan (розклад руху), das Gleis, die Gleise (колія), die Abfahrt (відправлення), die Ankunft (прибуття), die Verspätung (запізнення). Рух: abfahren, fährt ab, fuhr ab, ist abgefahren (відправлятися); ankommen, kam an, ist angekommen (прибувати); umsteigen, stieg um, ist umgestiegen (пересідати); den Zug verpassen (запізнитися на поїзд). Готель: die Unterkunft (житло), das Einzelzimmer (одномісний номер), das Doppelzimmer (двомісний номер), die Rezeption (рецепція), buchen (бронювати), das Gepäck (багаж), der Koffer, die Koffer (валіза). У місті: die Haltestelle (зупинка), die Ampel (світлофор), die Kreuzung (перехрестя), abbiegen, bog ab, ist abgebogen (повертати), geradeaus (прямо), links (ліворуч), rechts (праворуч).",
+			"example": "Спочатку визначте, де перебуває людина: біля каси, на пероні, у поїзді, в готелі чи на вулиці. Потім знайдіть головне: час, номер колії, ціну, напрямок. У поясненні дороги стежте за словами zuerst, dann і danach (спочатку, потім, після того). Коли бачите дієслово з відокремлюваним префіксом, обов’язково дочитайте речення до кінця.",
+			"mistakes": "Завдання: прочитайте оголошення й виберіть відповідь. «Der Zug nach Odesa fährt heute nicht von Gleis 2, sondern von Gleis 5». Що змінюється: die Abfahrtszeit (час відправлення), der Bahnsteig (перон) чи das Ziel (кінцева станція)? Розв’язання: інший лише номер колії. Про новий час чи нову станцію не йдеться. Відповідь: der Bahnsteig. Спробуйте самі: «In München müssen wir ___, denn es gibt keinen direkten Zug»: umsteigen чи aussehen. (Відповідь: umsteigen.)",
+			"practice": "Кажуть «mit dem Zug fahren», а не «gehen»: gehen означає йти пішки, хоч українське «іду» часто стосується й транспорту. Із ankommen місце називають через in або an з Dativ, а не через nach: «Wir kommen in Berlin an». Der Bahnhof є вокзалом, а die Haltestelle зупинкою автобуса чи трамвая. Verpassen вживають про транспорт, на який не встигли, а vergessen означає забути. Die Fahrkarte потрібна для проїзду, а die Eintrittskarte для входу в музей чи на концерт. Das Gepäck не має множини.",
+			"related": "Прийменники з Akkusativ і з Dativ (#52); Прийменники місця й напрямку: wo чи wohin (#54); Perfekt: haben чи sein (#80)"
+		}
+	}
+}

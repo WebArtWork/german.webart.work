@@ -1,0 +1,242 @@
+[
+	{
+		"n": 2,
+		"slug": "002-noun-gender-and-articles",
+		"title": {
+			"en": "Noun gender and articles",
+			"ua": "Рід іменників і артиклі der, die, das, ein"
+		}
+	},
+	{
+		"n": 6,
+		"slug": "006-the-four-cases",
+		"title": {
+			"en": "The four cases",
+			"ua": "Чотири відмінки: Nominativ, Akkusativ, Dativ, Genitiv"
+		}
+	},
+	{
+		"n": 20,
+		"slug": "020-personal-and-possessive-pronouns",
+		"title": {
+			"en": "Personal and possessive pronouns",
+			"ua": "Особові та присвійні займенники"
+		}
+	},
+	{
+		"n": 33,
+		"slug": "033-adjective-endings",
+		"title": {
+			"en": "Adjective endings",
+			"ua": "Відмінювання прикметників"
+		}
+	},
+	{
+		"n": 37,
+		"slug": "037-comparing-adjectives-and-adverbs",
+		"title": {
+			"en": "Comparing adjectives and adverbs",
+			"ua": "Ступені порівняння прикметників і прислівників"
+		}
+	},
+	{
+		"n": 52,
+		"slug": "052-prepositions-with-the-accusative-or-the-dative",
+		"title": {
+			"en": "Prepositions with the accusative or the dative",
+			"ua": "Прийменники з Akkusativ і з Dativ"
+		}
+	},
+	{
+		"n": 54,
+		"slug": "054-two-way-prepositions-wo-or-wohin",
+		"title": {
+			"en": "Two-way prepositions: wo or wohin",
+			"ua": "Прийменники місця й напрямку: wo чи wohin"
+		}
+	},
+	{
+		"n": 64,
+		"slug": "064-word-order-in-main-clauses",
+		"title": {
+			"en": "Word order in main clauses",
+			"ua": "Порядок слів у головному реченні"
+		}
+	},
+	{
+		"n": 80,
+		"slug": "080-perfekt-with-haben-or-sein",
+		"title": {
+			"en": "Perfekt with haben or sein",
+			"ua": "Perfekt: haben чи sein"
+		}
+	},
+	{
+		"n": 83,
+		"slug": "083-pr-teritum-telling-a-story-in-the-past",
+		"title": {
+			"en": "Präteritum: telling a story in the past",
+			"ua": "Präteritum: розповідь про минуле"
+		}
+	},
+	{
+		"n": 87,
+		"slug": "087-plusquamperfekt-and-nachdem",
+		"title": {
+			"en": "Plusquamperfekt and nachdem",
+			"ua": "Plusquamperfekt і nachdem: що було раніше"
+		}
+	},
+	{
+		"n": 98,
+		"slug": "098-futur-i-and-the-uses-of-werden",
+		"title": {
+			"en": "Futur I and the uses of werden",
+			"ua": "Futur I і три ролі дієслова werden"
+		}
+	},
+	{
+		"n": 106,
+		"slug": "106-modal-verbs",
+		"title": {
+			"en": "Modal verbs",
+			"ua": "Модальні дієслова: können, dürfen, müssen, sollen, wollen, mögen"
+		}
+	},
+	{
+		"n": 118,
+		"slug": "118-passive-pr-sens-and-pr-teritum",
+		"title": {
+			"en": "Passive: Präsens and Präteritum",
+			"ua": "Пасивний стан: Präsens і Präteritum"
+		}
+	},
+	{
+		"n": 129,
+		"slug": "129-konjunktiv-ii-wishes-and-unreal-conditions",
+		"title": {
+			"en": "Konjunktiv II: wishes and unreal conditions",
+			"ua": "Konjunktiv II: würde, hätte, wäre, könnte"
+		}
+	},
+	{
+		"n": 141,
+		"slug": "141-infinitive-with-and-without-zu",
+		"title": {
+			"en": "Infinitive with and without zu",
+			"ua": "Інфінітив із zu і без zu; um, ohne, statt ... zu"
+		}
+	},
+	{
+		"n": 152,
+		"slug": "152-clauses-with-weil-da-dass-and-ob",
+		"title": {
+			"en": "Clauses with weil, da, dass and ob",
+			"ua": "Підрядні речення: weil, da, dass, ob"
+		}
+	},
+	{
+		"n": 155,
+		"slug": "155-wenn-or-als-time-and-condition",
+		"title": {
+			"en": "Wenn or als: time and condition",
+			"ua": "Wenn чи als: час і умова"
+		}
+	},
+	{
+		"n": 159,
+		"slug": "159-relative-clauses",
+		"title": {
+			"en": "Relative clauses",
+			"ua": "Означальні речення: der, die, das"
+		}
+	},
+	{
+		"n": 163,
+		"slug": "163-contrast-result-and-purpose",
+		"title": {
+			"en": "Contrast, result and purpose",
+			"ua": "Obwohl, trotzdem, deshalb, damit"
+		}
+	},
+	{
+		"n": 174,
+		"slug": "174-people-character-family-relationships",
+		"title": {
+			"en": "People: character, family, relationships",
+			"ua": "Людина: характер, родина та стосунки"
+		}
+	},
+	{
+		"n": 178,
+		"slug": "178-health-food-and-sport",
+		"title": {
+			"en": "Health, food and sport",
+			"ua": "Здоров’я, харчування та спорт"
+		}
+	},
+	{
+		"n": 182,
+		"slug": "182-school-education-and-work",
+		"title": {
+			"en": "School, education and work",
+			"ua": "Школа, освіта та робота"
+		}
+	},
+	{
+		"n": 187,
+		"slug": "187-travel-and-transport",
+		"title": {
+			"en": "Travel and transport",
+			"ua": "Подорожі та транспорт"
+		}
+	},
+	{
+		"n": 191,
+		"slug": "191-nature-and-the-environment",
+		"title": {
+			"en": "Nature and the environment",
+			"ua": "Природа та довкілля"
+		}
+	},
+	{
+		"n": 216,
+		"slug": "216-verbs-with-prepositions-worauf-and-darauf",
+		"title": {
+			"en": "Verbs with prepositions, worauf and darauf",
+			"ua": "Дієслова з прийменниками: warten auf, worauf, darauf"
+		}
+	},
+	{
+		"n": 238,
+		"slug": "238-reading-for-the-main-idea-headings",
+		"title": {
+			"en": "Reading for the main idea: headings",
+			"ua": "Як дібрати заголовок до тексту"
+		}
+	},
+	{
+		"n": 241,
+		"slug": "241-scanning-matching-situations-to-notices",
+		"title": {
+			"en": "Scanning: matching situations to notices",
+			"ua": "Як зіставити ситуацію з оголошенням"
+		}
+	},
+	{
+		"n": 243,
+		"slug": "243-reading-for-detail-multiple-choice",
+		"title": {
+			"en": "Reading for detail: multiple choice",
+			"ua": "Запитання з вибором відповіді до тексту"
+		}
+	},
+	{
+		"n": 251,
+		"slug": "251-gapped-texts-grammar-and-links",
+		"title": {
+			"en": "Gapped texts: grammar and links",
+			"ua": "Пропуски в тексті: граматика і зв’язок речень"
+		}
+	}
+]

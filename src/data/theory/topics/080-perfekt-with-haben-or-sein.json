@@ -1,0 +1,52 @@
+{
+	"n": 80,
+	"slug": "080-perfekt-with-haben-or-sein",
+	"title": {
+		"en": "Perfekt with haben or sein",
+		"ua": "Perfekt: haben чи sein"
+	},
+	"short": {
+		"en": "The Perfekt is the usual German past in conversation. It has two parts: haben or sein in the second position and the Partizip II (past participle) at the end: Ich habe Pizza gemacht. Er ist nach Hause gegangen. Most verbs take haben. Sein is used when someone moves from one place to another or changes their state, and also with sein and bleiben.",
+		"ua": "Perfekt є звичним німецьким минулим часом у розмові. Він складається з двох частин: haben або sein на другому місці та Partizip II (дієприкметник) у кінці: «Ich habe Pizza gemacht» (я приготував піцу), «Er ist nach Hause gegangen» (він пішов додому). Більшість дієслів вживаються з haben. Sein беруть, коли хтось переміщується з місця в місце чи змінює свій стан, а також із дієсловами sein і bleiben."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Ukrainian needs one word for the past: «я приїхав», «я читав». German friends tell about yesterday with two words, and the learner must choose the right helper. Ich habe gefahren instead of ich bin gefahren is one of the best known mistakes.",
+			"rules": "The Perfekt is built from a present form of haben or sein and the Partizip II of the main verb. The helper changes with the subject, the participle does not: ich habe gelernt, wir haben gelernt. The participle stands at the end of the main clause. In the main clause the helper and the participle make a frame, and the rest of the sentence stands between them: Ich habe gestern mit Opa Schach gespielt.",
+			"method": "Regular (weak) verbs: ge + stem + t: gemacht, gespielt, gearbeitet. Strong verbs: ge + stem + en, often with a new vowel: fahren, fuhr, ist gefahren; schreiben, schrieb, hat geschrieben; gehen, ging, ist gegangen. Some mixed verbs: bringen, hat gebracht; denken, hat gedacht. Separable verbs put ge inside: angerufen, eingekauft, aufgestanden. No ge: verbs in -ieren (telefoniert, studiert) and verbs with be-, emp-, ent-, er-, ge-, ver-, zer- (besucht, verstanden, erzählt). With sein: movement to another place (kommen, gehen, fahren, fliegen, laufen), change of state (aufwachen, einschlafen, aufstehen, werden, wachsen), and also sein (ist gewesen), bleiben (ist geblieben), passieren (ist passiert). With haben: verbs with an Akkusativ object, reflexive verbs (ich habe mich gefreut) and most others, also arbeiten, schlafen, stehen, sitzen and liegen in the standard of northern and central Germany.",
+			"example": "Look for an Akkusativ object: if there is one, take haben. If not, ask whether the subject gets to a new place or a new state: then take sein. Remember sein, bleiben and passieren separately. Then form the participle: check for a separable prefix, an inseparable prefix or -ieren. At the end, check that the helper agrees with the subject: du bist gekommen, ihr habt gelacht, die Kinder sind eingeschlafen.",
+			"mistakes": "Task: put into the Perfekt: \"Wir fahren nach Odesa und besuchen das Museum.\" Solution: fahren shows movement to a place and has no object, so sind and gefahren. Besuchen has an object and the prefix be-, so haben and besucht without ge. Answer: Wir sind nach Odesa gefahren und haben das Museum besucht. Try it: \"Ich stehe früh auf und lese ein Buch.\" (Answer: Ich bin früh aufgestanden und habe ein Buch gelesen.)",
+			"practice": "A verb of movement can take haben when it has an object: Der Vater hat das Auto in die Garage gefahren. In southern Germany people also say ich bin gestanden, but school tests in the standard form expect ich habe gestanden. Do not write gebesucht or gestudiert, and do not forget that the participle goes to the end. Modal verbs in the Perfekt are a separate topic and are not covered here. With a reflexive verb such as sich setzen the helper is haben, even when the meaning includes movement: Er hat sich gesetzt.",
+			"related": "Präteritum: telling a story in the past (#83); Word order in main clauses (#64); Plusquamperfekt and nachdem (#87)"
+		},
+		"ua": {
+			"idea": "Українській для минулого досить одного слова: «я приїхав», «я читав». Німецькою про вчорашній день розповідають двома словами, і треба правильно вибрати допоміжне дієслово. «Ich habe gefahren» замість «ich bin gefahren» є однією з найвідоміших помилок.",
+			"rules": "Perfekt утворюють із теперішньої форми haben або sein та Partizip II основного дієслова. Допоміжне дієслово змінюється за особами, а дієприкметник ні: «ich habe gelernt», «wir haben gelernt». Дієприкметник стоїть у кінці головного речення. У головному реченні допоміжне дієслово й дієприкметник утворюють рамку, а решта речення стоїть між ними: «Ich habe gestern mit Opa Schach gespielt» (я вчора грав з дідусем у шахи).",
+			"method": "Правильні (слабкі) дієслова: ge + основа + t: gemacht, gespielt, gearbeitet. Сильні дієслова: ge + основа + en, часто з іншим голосним: fahren, fuhr, ist gefahren (їхати); schreiben, schrieb, hat geschrieben (писати); gehen, ging, ist gegangen (іти). Деякі мішані: bringen, hat gebracht (принести); denken, hat gedacht (думати). У відокремлюваних дієсловах ge стоїть усередині: angerufen, eingekauft, aufgestanden. Без ge: дієслова на -ieren (telefoniert, studiert) та дієслова з be-, emp-, ent-, er-, ge-, ver-, zer- (besucht, verstanden, erzählt). Із sein: переміщення в інше місце (kommen, gehen, fahren, fliegen, laufen), зміна стану (aufwachen, einschlafen, aufstehen, werden, wachsen), а також sein (ist gewesen), bleiben (ist geblieben), passieren (ist passiert). Із haben: дієслова з додатком в Akkusativ, зворотні дієслова («ich habe mich gefreut», я зрадів) і більшість інших, зокрема arbeiten, schlafen, а також stehen, sitzen, liegen у нормі північної та центральної Німеччини.",
+			"example": "Пошукайте додаток в Akkusativ: якщо він є, беріть haben. Якщо немає, запитайте, чи опиняється підмет у новому місці або новому стані: тоді беріть sein. Окремо запам’ятайте sein, bleiben і passieren. Потім утворіть дієприкметник: перевірте, чи є відокремлюваний префікс, невідокремлюваний префікс або -ieren. Наприкінці перевірте, чи узгоджене допоміжне дієслово з підметом: «du bist gekommen» (ти прийшов), «ihr habt gelacht» (ви сміялися), «die Kinder sind eingeschlafen» (діти заснули).",
+			"mistakes": "Завдання: поставте в Perfekt: «Wir fahren nach Odesa und besuchen das Museum» (ми їдемо в Одесу й відвідуємо музей). Розв’язання: fahren означає рух до місця й не має додатка, тому sind і gefahren. Besuchen має додаток і префікс be-, тому haben та besucht без ge. Відповідь: «Wir sind nach Odesa gefahren und haben das Museum besucht». Спробуйте самі: «Ich stehe früh auf und lese ein Buch». (Відповідь: Ich bin früh aufgestanden und habe ein Buch gelesen.)",
+			"practice": "Дієслово руху може мати haben, якщо є додаток: «Der Vater hat das Auto in die Garage gefahren» (тато завів машину в гараж). На півдні Німеччини кажуть і «ich bin gestanden», але в шкільних завданнях за літературною нормою очікують «ich habe gestanden». Не пишіть «gebesucht» чи «gestudiert» і не забувайте, що дієприкметник іде в кінець. Perfekt модальних дієслів є окремим питанням і тут не розглядається. Зі зворотним дієсловом, як-от sich setzen, вживають haben, навіть коли є рух: «Er hat sich gesetzt» (він сів).",
+			"related": "Präteritum: розповідь про минуле (#83); Порядок слів у головному реченні (#64); Plusquamperfekt і nachdem: що було раніше (#87)"
+		}
+	}
+}

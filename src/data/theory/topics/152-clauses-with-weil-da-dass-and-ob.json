@@ -1,0 +1,52 @@
+{
+	"n": 152,
+	"slug": "152-clauses-with-weil-da-dass-and-ob",
+	"title": {
+		"en": "Clauses with weil, da, dass and ob",
+		"ua": "Підрядні речення: weil, da, dass, ob"
+	},
+	"short": {
+		"en": "The words weil (because), da (since, as), dass (that) and ob (whether) begin a subordinate clause. In such a clause the conjugated verb goes to the very end, and a comma separates it from the main clause: Ich bleibe zu Hause, weil ich krank bin. Weil and da give a reason, dass gives the content of a thought or statement, and ob reports a yes-or-no question.",
+		"ua": "Слова weil (бо, тому що), da (оскільки), dass (що) та ob (чи) починають підрядне речення. У ньому відмінюване дієслово йде в самий кінець, а від головного речення його відокремлюють комою: «Ich bleibe zu Hause, weil ich krank bin» (я залишаюся вдома, бо я хворий). Weil і da називають причину, dass передає зміст думки чи вислову, а ob вводить запитання, на яке відповідають «так» чи «ні»."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "With these four words you can explain why, say what you think and ask politely. The word order differs sharply from Ukrainian, where the verb after «тому що» may stand almost anywhere. The НМТ often checks both the right conjunction and the place of the verb.",
+			"rules": "A sentence may have a main clause, which can stand alone, and a subordinate clause, which depends on it. A conjunction shows the link. In German the subordinate clause has its own order: conjunction, subject, other words, and the conjugated verb at the end. In \"Ich weiß, dass er heute kommt\" (I know that he is coming today) the verb waits until the very end. So when you read a long sentence, look for the action at the end of the clause.",
+			"method": "Weil answers Warum? (why?): Er lernt viel, weil er eine Prüfung hat. Da also gives a reason, often one that the listener already knows, and frequently stands at the beginning: Da es schon spät ist, gehen wir. Dass follows verbs like wissen, sagen, glauben, hoffen: Ich glaube, dass Ira recht hat. Ob means whether and follows fragen or nicht wissen: Er fragt, ob der Laden offen ist. A question with a question word keeps that word instead of ob: Ich weiß nicht, wo er wohnt. In a separable verb the two parts join again: Ich weiß, dass er früh aufsteht. With two verb parts the conjugated one is last: weil ich nicht kommen kann; dass sie den Brief gelesen hat.",
+			"example": "First decide what the clause says. A reason: weil or da. The content of knowing or saying: dass. A yes-or-no question inside the sentence: ob. Then move the conjugated verb to the end and put a comma before the clause. If the subordinate clause comes first, it takes the first position, so the main clause begins with its verb: Weil es kalt ist, trage ich eine Mütze.",
+			"mistakes": "Task: join the sentences with the right word: \"Oleh kommt nicht. Er muss seiner Mutter helfen.\" Solution: the second sentence gives the reason, so we use weil. The verb muss goes to the end: Oleh kommt nicht, weil er seiner Mutter helfen muss. Try it: \"Ich weiß nicht: Fährt der Zug pünktlich ab?\" Join it into one sentence. (Answer: Ich weiß nicht, ob der Zug pünktlich abfährt.)",
+			"practice": "Denn also means because, but it does not change the word order: denn er ist krank. Do not write \"weil er ist krank\" in written German, although you may hear it in speech. Do not confuse dass with das: das is an article or a pronoun. Do not use wenn for whether: in \"I do not know whether he is coming\" you need ob. Do not forget the comma. The comma is also needed when the subordinate clause comes first: it then stands between two verbs, as in \"Dass du kommst, freut mich\" (I am glad that you are coming).",
+			"related": "Word order in main clauses (#64); Wenn or als: time and condition (#155); Contrast, result and purpose (#163)"
+		},
+		"ua": {
+			"idea": "З цими чотирма словами можна пояснити причину, сказати, що ви думаєте, і ввічливо запитати. Порядок слів тут помітно відрізняється від українського, де після «тому що» дієслово може стояти майже будь-де. НМТ часто перевіряє і вибір сполучника, і місце дієслова.",
+			"rules": "Складнопідрядне речення має головне, яке може стояти самостійно, і підрядне, яке від нього залежить. Їхній зв’язок показує сполучник. У німецькому підрядному свій порядок слів: сполучник, підмет, інші слова і відмінюване дієслово в кінці. Українською ми кажемо «я знаю, що він сьогодні прийде», а німецькою дієслово «прийде» чекає до самого кінця: «Ich weiß, dass er heute kommt». Тому, читаючи довге речення, шукайте дію наприкінці підрядного.",
+			"method": "Weil відповідає на запитання Warum? (чому?): «Er lernt viel, weil er eine Prüfung hat» (він багато вчиться, бо має іспит). Da теж називає причину, часто вже відому співрозмовникові, і нерідко стоїть на початку: «Da es schon spät ist, gehen wir» (оскільки вже пізно, ми йдемо). Dass стоїть після дієслів wissen (знати), sagen (казати), glauben (вважати), hoffen (сподіватися): «Ich glaube, dass Ira recht hat» (я думаю, що Іра має рацію). Ob означає «чи» і стоїть після fragen або nicht wissen: «Er fragt, ob der Laden offen ist» (він питає, чи відчинена крамниця). Якщо запитання має питальне слово, воно й залишається замість ob: «Ich weiß nicht, wo er wohnt». Відокремлюваний префікс у підрядному знову з’єднується з дієсловом: «Ich weiß, dass er früh aufsteht». Якщо частин дієслова дві, відмінювана стоїть останньою: weil ich nicht kommen kann; dass sie den Brief gelesen hat.",
+			"example": "Спочатку визначте, що каже підрядне речення. Причину: weil або da. Зміст того, що знають чи кажуть: dass. Запитання «так чи ні» всередині речення: ob. Потім перенесіть відмінюване дієслово в кінець і поставте кому перед підрядним. Якщо підрядне стоїть першим, воно займає перше місце, тому головне починається з дієслова: «Weil es kalt ist, trage ich eine Mütze» (оскільки холодно, я ношу шапку).",
+			"mistakes": "Завдання: об’єднайте речення потрібним словом: «Oleh kommt nicht. Er muss seiner Mutter helfen». Розв’язання: друге речення називає причину, тому беремо weil. Дієслово muss переходить у кінець: «Oleh kommt nicht, weil er seiner Mutter helfen muss». Спробуйте самі: «Ich weiß nicht: Fährt der Zug pünktlich ab?» Зробіть з цього одне речення. (Відповідь: Ich weiß nicht, ob der Zug pünktlich abfährt.)",
+			"practice": "Denn теж означає «бо», але порядку слів не змінює: denn er ist krank. У письмовому мовленні не пишіть «weil er ist krank», хоча в розмові таке можна почути. Не плутайте dass і das: das це артикль або займенник. Українське «чи» в реченні «я не знаю, чи він прийде» це ob, а не wenn. Не забувайте про кому. Кому ставлять і тоді, коли підрядне стоїть першим: вона розділяє два дієслова, наприклад «Dass du kommst, freut mich» (мене тішить, що ти прийдеш).",
+			"related": "Порядок слів у головному реченні (#64); Wenn чи als: час і умова (#155); Obwohl, trotzdem, deshalb, damit (#163)"
+		}
+	}
+}

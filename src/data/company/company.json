@@ -1,0 +1,224 @@
+{
+	"_id": "",
+	"logo": "/logo.svg",
+	"name": "German",
+	"title": "German | Learn it, practise it, prove it",
+	"description": "German for Ukrainian school students and the НМТ exam: 30 lessons on grammar, words and reading, explained in Ukrainian and English, with practice.",
+	"siteUrl": "https://german.webart.work",
+	"image": "https://german.webart.work/logo.svg",
+	"defaultSeo": {
+		"title": "German | Learn it, practise it, prove it",
+		"description": "German for Ukrainian school students and the НМТ exam: 30 lessons on grammar, words and reading, explained in Ukrainian and English, with practice.",
+		"image": "/seo/cover.jpg"
+	},
+	"pageSeo": {
+		"/": {
+			"title": "German | Learn it, practise it, prove it",
+			"description": "German for Ukrainian school students and the НМТ exam: 30 lessons on grammar, words and reading, explained in Ukrainian and English, with practice.",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory": {
+			"title": "German theories",
+			"description": "Explore all 30 German theories across 16 topics, short and detailed.",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/print/short": {
+			"title": "Print short German theories",
+			"robots": "noindex, nofollow"
+		},
+		"/theory/print/full": {
+			"title": "Print full German theories",
+			"robots": "noindex, nofollow"
+		},
+		"/practice": {
+			"title": "German practice",
+			"description": "German questions on every lesson, checked instantly, with a rating that follows your progress.",
+			"image": "/seo/cover.jpg"
+		},
+		"/climb": {
+			"title": "German climb",
+			"description": "German questions matched to your rank: answer one and you climb, miss one and you drop.",
+			"image": "/seo/cover.jpg"
+		},
+		"/world": {
+			"title": "German World",
+			"description": "Walk through a hall with a room for every topic: read the theories and answer questions at the tables.",
+			"image": "/seo/cover.jpg"
+		},
+		"/privacy": {
+			"title": "Privacy policy",
+			"description": "How German handles account information and study progress.",
+			"image": "/seo/cover.jpg"
+		},
+		"/support": {
+			"title": "Support",
+			"description": "Contact the German learning platform team.",
+			"image": "/seo/cover.jpg"
+		},
+		"/licenses": {
+			"title": "Licenses and credits",
+			"description": "Software licenses and credits for German.",
+			"image": "/seo/cover.jpg"
+		},
+		"/sign-in": {
+			"title": "Sign in",
+			"robots": "noindex, nofollow",
+			"image": "/seo/cover.jpg"
+		},
+		"/profile": {
+			"title": "Your German profile",
+			"robots": "noindex, nofollow",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/002-noun-gender-and-articles": {
+			"title": "Noun gender and articles",
+			"description": "Every German noun has a gender: masculine (der Tisch, the table), feminine (die Lampe, the lamp) or neuter (das Buch, the book). Learn each noun together with its article. A thing ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/006-the-four-cases": {
+			"title": "The four cases",
+			"description": "German has four cases, and the article shows them most clearly. The Nominativ names who does something (Der Vater kocht, Father is cooking). The Akkusativ usually names what the ac",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/020-personal-and-possessive-pronouns": {
+			"title": "Personal and possessive pronouns",
+			"description": "A personal pronoun replaces a noun and changes with the case: ich, mich, mir (I, me, to me); er, ihn, ihm (he, him, to him). A possessive pronoun shows whose something is: mein (my",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/033-adjective-endings": {
+			"title": "Adjective endings",
+			"description": "An adjective before a noun takes an ending, an adjective after sein does not: der kleine Hund, but Der Hund ist klein (the dog is small). The ending depends on the article, the gen",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/037-comparing-adjectives-and-adverbs": {
+			"title": "Comparing adjectives and adverbs",
+			"description": "German forms the comparative with -er and the superlative with am ...sten: schnell, schneller, am schnellsten (fast, faster, fastest). Many short words also get an umlaut: alt, ält",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/052-prepositions-with-the-accusative-or-the-dative": {
+			"title": "Prepositions with the accusative or the dative",
+			"description": "Many German prepositions always take the same case, whatever the sentence means. Durch, für, gegen, ohne and um take the Akkusativ (the accusative case): für meinen Bruder, ohne de",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/054-two-way-prepositions-wo-or-wohin": {
+			"title": "Two-way prepositions: wo or wohin",
+			"description": "Nine German prepositions can take two cases: an, auf, hinter, in, neben, über, unter, vor and zwischen. If you ask wo (where is it?), use the Dativ: Das Buch liegt auf dem Tisch. I",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/064-word-order-in-main-clauses": {
+			"title": "Word order in main clauses",
+			"description": "In a German statement the conjugated verb stands in the second position: Heute lerne ich Deutsch. The first position can hold the subject, a time, a place or an object, and then th",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/080-perfekt-with-haben-or-sein": {
+			"title": "Perfekt with haben or sein",
+			"description": "The Perfekt is the usual German past in conversation. It has two parts: haben or sein in the second position and the Partizip II (past participle) at the end: Ich habe Pizza gemach",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/083-pr-teritum-telling-a-story-in-the-past": {
+			"title": "Präteritum: telling a story in the past",
+			"description": "The Präteritum is the one-word past of German. It is the normal tense of stories, fairy tales and reports: Er ging in den Wald und fand einen Schlüssel. Weak verbs add -te (machen,",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/087-plusquamperfekt-and-nachdem": {
+			"title": "Plusquamperfekt and nachdem",
+			"description": "The Plusquamperfekt shows that one past action happened before another past action. It is formed with hatte or war and the Partizip II: ich hatte gegessen (I had eaten), er war gek",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/098-futur-i-and-the-uses-of-werden": {
+			"title": "Futur I and the uses of werden",
+			"description": "The verb werden has three jobs. With an infinitive it forms the Futur I: Ich werde dich anrufen (I will call you). With a noun or an adjective it means to become: Er wird Arzt (He ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/106-modal-verbs": {
+			"title": "Modal verbs",
+			"description": "Modal verbs show ability, permission, duty or wish: können (can), dürfen (may, be allowed to), müssen (must, have to), sollen (be supposed to), wollen (want to), mögen (like). The ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/118-passive-pr-sens-and-pr-teritum": {
+			"title": "Passive: Präsens and Präteritum",
+			"description": "The passive shows what happens to someone or something, while the doer is less important. It is formed with werden and the Partizip II: Das Fahrrad wird repariert (The bike is bein",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/129-konjunktiv-ii-wishes-and-unreal-conditions": {
+			"title": "Konjunktiv II: wishes and unreal conditions",
+			"description": "The Konjunktiv II speaks about things that are not real now: wishes, dreams and unreal conditions. It also makes requests polite. The main forms are wäre (would be), hätte (would h",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/141-infinitive-with-and-without-zu": {
+			"title": "Infinitive with and without zu",
+			"description": "A second verb often stands at the end of a German sentence in the infinitive. After modal verbs and a few others it stands without zu: Ich kann gut schwimmen. After many verbs, nou",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/152-clauses-with-weil-da-dass-and-ob": {
+			"title": "Clauses with weil, da, dass and ob",
+			"description": "The words weil (because), da (since, as), dass (that) and ob (whether) begin a subordinate clause. In such a clause the conjugated verb goes to the very end, and a comma separates ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/155-wenn-or-als-time-and-condition": {
+			"title": "Wenn or als: time and condition",
+			"description": "Both wenn and als can mean when. Use als for one event or one period in the past: Als ich klein war, lebte ich in Poltawa. Use wenn for actions that happened again and again in the",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/159-relative-clauses": {
+			"title": "Relative clauses",
+			"description": "A relative clause tells more about a noun. It begins with a relative pronoun, usually a form of der, die or das, and its verb stands at the end: Der Mann, der dort steht, ist mein ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/163-contrast-result-and-purpose": {
+			"title": "Contrast, result and purpose",
+			"description": "Obwohl (although) and damit (so that) begin a subordinate clause with the verb at the end. Trotzdem (nevertheless) and deshalb (that is why) stand in a main clause, and the verb co",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/174-people-character-family-relationships": {
+			"title": "People: character, family, relationships",
+			"description": "This topic helps you describe people: what they are like, who belongs to the family and how people get along. Character is named with adjectives: Meine Freundin ist ehrlich und hil",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/178-health-food-and-sport": {
+			"title": "Health, food and sport",
+			"description": "This topic is about healthy habits: what we eat, how much we move and what we do when we are ill. Ich esse viel Obst und Gemüse (I eat a lot of fruit and vegetables). Er treibt dre",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/182-school-education-and-work": {
+			"title": "School, education and work",
+			"description": "This topic is about learning, exams and choosing a job. Ich lerne für die Prüfung (I am studying for the exam). Meine Schwester studiert Medizin in Charkiw (my sister studies medic",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/187-travel-and-transport": {
+			"title": "Travel and transport",
+			"description": "This topic helps you travel: buy a ticket, find the platform, change trains, book a room and ask the way. Eine Fahrkarte nach Lwiw, hin und zurück, bitte (a return ticket to Lviv, ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/191-nature-and-the-environment": {
+			"title": "Nature and the environment",
+			"description": "This topic is about the weather, natural disasters and protecting nature. Weather sentences often begin with es: Es regnet, es ist windig (it is raining, it is windy). Disasters ha",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/216-verbs-with-prepositions-worauf-and-darauf": {
+			"title": "Verbs with prepositions, worauf and darauf",
+			"description": "Many German verbs take a fixed preposition, and the preposition decides the case: warten auf (to wait for), denken an (to think of), träumen von (to dream of). Learn the verb, the ",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/238-reading-for-the-main-idea-headings": {
+			"title": "Reading for the main idea: headings",
+			"description": "A heading names the main idea of the whole text, not one detail in it. Read the paragraph, say in your own words what it is about, and only then look at the headings. The right one",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/241-scanning-matching-situations-to-notices": {
+			"title": "Scanning: matching situations to notices",
+			"description": "In this task you get people with wishes and several short notices. You do not translate every word: you look for conditions. Underline what each person needs: day, age, price, leve",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/243-reading-for-detail-multiple-choice": {
+			"title": "Reading for detail: multiple choice",
+			"description": "In this task you read a text and choose one of several answers to each question. Find the place in the text that the question is about and compare each option with it. The right an",
+			"image": "/seo/cover.jpg"
+		},
+		"/theory/251-gapped-texts-grammar-and-links": {
+			"title": "Gapped texts: grammar and links",
+			"description": "In a gapped text you put words, phrases or parts of sentences back into their places. Meaning is not enough: grammar helps. Look at the verb position, the case and the linking word",
+			"image": "/seo/cover.jpg"
+		}
+	}
+}

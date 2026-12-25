@@ -1,0 +1,52 @@
+{
+	"n": 238,
+	"slug": "238-reading-for-the-main-idea-headings",
+	"title": {
+		"en": "Reading for the main idea: headings",
+		"ua": "Як дібрати заголовок до тексту"
+	},
+	"short": {
+		"en": "A heading names the main idea of the whole text, not one detail in it. Read the paragraph, say in your own words what it is about, and only then look at the headings. The right one often uses synonyms: the text says «Rad» (bike), the heading «Fahrrad». A heading that repeats a word from the text is not always right: it may name only one sentence.",
+		"ua": "Заголовок називає головну думку всього тексту, а не одну його деталь. Прочитайте абзац, скажіть своїми словами, про що він, і лише потім дивіться на заголовки. Правильний часто містить синоніми: у тексті «Rad» (велосипед), а в заголовку «Fahrrad». Заголовок, що повторює слово з тексту, не обов’язково правильний: він може стосуватися лише одного речення."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Reading tasks of the НМТ can ask you to choose a heading for each short text. The same skill helps when you pick an article to read or give a title to your own text. It also saves time: when you know what each paragraph is about, you find the right place for other questions faster.",
+			"rules": "Every paragraph has a topic (what it is about) and a main idea (what is said about the topic). The topic «Schulgarten» (school garden) can give different main ideas: how the garden appeared, why pupils like it, who may work there. A good heading covers all sentences of the paragraph. A heading that fits only one of them is too narrow; a heading that promises more than the paragraph says is too broad. So the question is not «Is this in the text?» but «Is this what the whole text is about?». Many wrong headings mention something that really is in the text.",
+			"method": "die Überschrift, die Überschriften (heading); der Absatz, die Absätze (paragraph); der Hauptgedanke (main idea); das Schlüsselwort (key word). The first and the last sentence often show the main idea, but not always. Words like «aber» (but), «jedoch» (however) and «trotzdem» (still) often turn the thought, so the important part may come after them. Synonyms and general words link text and heading: das Rad and das Fahrrad, billig and günstig, Fußball and Schwimmen and der Sport.",
+			"example": "1) Read the whole paragraph once without stopping at unknown words. 2) Say its main idea in five Ukrainian or German words. 3) Read all headings and keep those close to your words. 4) Test each one: does every sentence belong to it? 5) Mark used headings. Some headings are extra. If two texts seem to fit one heading, compare what is different about them. If you do not know a word, look at its parts: in «Schülerzeitung» you can see «Schüler» (pupil) and «Zeitung» (newspaper). Such compound words often carry the topic of the paragraph.",
+			"mistakes": "Text: «Mira fährt jeden Tag mit dem Rad zur Schule. So braucht sie keinen Bus, spart Geld und kommt wach im Unterricht an.» Headings: A) Der neue Schulbus. B) Die Vorteile des Radfahrens. C) Miras erste Unterrichtsstunde. Step 1: the text says what Mira gains by cycling. Step 2: A repeats the idea of a bus, C the word «Unterricht», but both name a side detail. B covers everything, though the text says «Rad» and not «Radfahren». Answer: B. Try it: «Im Park darf man grillen, aber nur auf dem Platz am See.» Choose: «Grillen nur an einem Ort» or «Baden im See». (Answer: the first one.)",
+			"practice": "Students choose a heading because one word is the same in both. They judge by the first sentence and miss a turn after «aber». They choose a very general heading such as «Die Schule» that fits several texts. Here you do not need every detail: searching for a date, price or name is a different task. Do not add what you know yourself; only the text counts. When you are not sure, leave that paragraph, solve the easier ones and return: fewer headings remain to choose from.",
+			"related": "Scanning: matching situations to notices (#241); Reading for detail: multiple choice (#243); Gapped texts: grammar and links (#251)"
+		},
+		"ua": {
+			"idea": "У читанні на НМТ може бути завдання дібрати заголовок до кожного короткого тексту. Це вміння потрібне й у житті: коли ви обираєте статтю для читання або називаєте власний твір. Це ще й заощаджує час: коли ви знаєте, про що кожен абзац, потрібне місце знаходиться швидше.",
+			"rules": "Кожен абзац має тему (про що він) і головну думку (що саме про це сказано). Тема «Schulgarten» (шкільний сад) може дати різні головні думки: як з’явився сад, чому учні його люблять, хто може там працювати. Добрий заголовок охоплює всі речення абзацу. Той, що пасує лише до одного, занадто вузький, а той, що обіцяє більше, ніж є в тексті, занадто широкий. Тому питайте себе не «Чи є це в тексті?», а «Чи про це весь текст?». Багато хибних заголовків називають те, що в тексті справді є.",
+			"method": "die Überschrift, die Überschriften (заголовок); der Absatz, die Absätze (абзац); der Hauptgedanke (головна думка); das Schlüsselwort (ключове слово). Головну думку часто видно з першого й останнього речення, але не завжди. Слова «aber» (але), «jedoch» (однак) і «trotzdem» (попри це) часто повертають думку, тому важливе може бути після них. Текст і заголовок пов’язують синоніми та загальні слова: das Rad і das Fahrrad, billig і günstig (дешевий), Fußball і Schwimmen та der Sport.",
+			"example": "1) Прочитайте весь абзац один раз, не зупиняючись на незнайомих словах. 2) Скажіть його головну думку п’ятьма словами, українською чи німецькою. 3) Прочитайте всі заголовки й залиште близькі до ваших слів. 4) Перевірте кожен: чи всі речення до нього належать? 5) Позначайте використані заголовки. Деякі з них зайві. Якщо два тексти здаються придатними до одного заголовка, порівняйте, чим вони різняться. Якщо слово незнайоме, розкладіть його на частини: у «Schülerzeitung» видно «Schüler» (учень) і «Zeitung» (газета). Такі складні слова часто й містять тему абзацу.",
+			"mistakes": "Текст: «Mira fährt jeden Tag mit dem Rad zur Schule. So braucht sie keinen Bus, spart Geld und kommt wach im Unterricht an.» Заголовки: A) Der neue Schulbus. B) Die Vorteile des Radfahrens. C) Miras erste Unterrichtsstunde. Крок 1: у тексті сказано, що Mira виграє завдяки велосипеду. Крок 2: A нагадує про автобус, C повторює тему уроків, але обидва називають побічну деталь. B охоплює все, хоча в тексті є «Rad», а не «Radfahren». Відповідь: B. Спробуйте самі: «Im Park darf man grillen, aber nur auf dem Platz am See.» Виберіть: «Grillen nur an einem Ort» чи «Baden im See». (Відповідь: перший.)",
+			"practice": "Учні вибирають заголовок лише тому, що в ньому є слово з тексту. Вони судять за першим реченням і пропускають поворот після «aber». Вибирають дуже загальний заголовок на зразок «Die Schule», який пасує до кількох текстів. Тут не потрібна кожна подробиця: пошук дати, ціни чи імені є іншим завданням. Не додавайте того, що знаєте самі: зважають лише на текст. Коли сумніваєтеся, відкладіть абзац, розв’яжіть легші й поверніться: заголовків на вибір стане менше.",
+			"related": "Як зіставити ситуацію з оголошенням (#241); Запитання з вибором відповіді до тексту (#243); Пропуски в тексті: граматика і зв’язок речень (#251)"
+		}
+	}
+}

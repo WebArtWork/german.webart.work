@@ -1,0 +1,52 @@
+{
+	"n": 159,
+	"slug": "159-relative-clauses",
+	"title": {
+		"en": "Relative clauses",
+		"ua": "Означальні речення: der, die, das"
+	},
+	"short": {
+		"en": "A relative clause tells more about a noun. It begins with a relative pronoun, usually a form of der, die or das, and its verb stands at the end: Der Mann, der dort steht, ist mein Onkel. The gender and number of the pronoun come from the noun before it, but its case comes from its role inside the relative clause: Der Mann, den du siehst, ist mein Onkel.",
+		"ua": "Означальне речення розповідає більше про іменник. Воно починається відносним займенником, зазвичай формою der, die чи das, а дієслово стоїть у кінці: «Der Mann, der dort steht, ist mein Onkel» (чоловік, який там стоїть, мій дядько). Рід і число займенника беруть від іменника перед ним, а відмінок залежить від його ролі в підрядному: «Der Mann, den du siehst, ist mein Onkel» (чоловік, якого ти бачиш, мій дядько)."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Relative clauses join two short sentences into one and appear in almost every text of the НМТ. Ukrainian uses «який» or «що», German changes the pronoun by gender, number and case, so you must see both the noun and the clause.",
+			"rules": "The relative pronoun has two links. With the noun before it, it agrees in gender and number. With its own clause, it agrees in case: it may be the subject, a direct object, an indirect object or follow a preposition. The clause is set off by commas and its conjugated verb goes to the end. Compare \"ein Buch, das gut ist\" (a book that is good) and \"ein Buch, das ich lese\" (a book that I am reading). In the first clause das is the subject, in the second it is the object, although the form is the same, since neuter Nominativ and Akkusativ are identical. In the masculine you can see the difference: der versus den.",
+			"method": "Nominativ: der (masculine), die (feminine), das (neuter), die (plural). Akkusativ: den, die, das, die. Dativ: dem, der, dem, denen. Genitiv (whose): dessen, deren, dessen, deren. A preposition stands before the pronoun and decides its case: der Freund, mit dem ich spiele; die Stadt, in der ich wohne; das Thema, über das wir sprechen. Some verbs take the Dativ (helfen, danken, gehören): die Kinder, denen ich helfe. After alles, etwas, nichts German uses was: alles, was ich weiß. For places wo is possible: die Stadt, wo ich wohne.",
+			"example": "Step one: find the noun and note its gender and number. Step two: look inside the clause and ask what the pronoun does. If the clause has no other subject, the pronoun is usually Nominativ. If there is a subject and a verb that needs an object, check whether that verb takes Akkusativ or Dativ. Step three: if there is a preposition, let it choose the case. Step four: put the verb at the end.",
+			"mistakes": "Task: \"Das Mädchen, ___ ich geholfen habe, heißt Oksana.\" Solution: das Mädchen is neuter singular. The verb helfen takes the Dativ, so we need the Dativ of das: dem. Try it: \"Die Lehrerin, ___ wir gefragt haben, war sehr freundlich.\" (Answer: die, because fragen takes the Akkusativ.)",
+			"practice": "Do not take the case from the noun in the main clause. Do not forget denen in the Dativ plural: not \"die Kinder, den ich helfe\". Do not put the preposition at the end: not \"die Stadt, die ich in wohne\". The relative pronoun cannot be left out, while English sometimes drops it. Note that Mädchen is grammatically neuter, so the pronoun is das. Do not confuse the relative pronoun das with the conjunction dass: if you could say \"which\", write das with one s. The comma stands before the pronoun, or before the preposition in front of it, and also after the clause if the main clause goes on.",
+			"related": "The four cases (#6); Noun gender and articles (#2); Clauses with weil, da, dass and ob (#152)"
+		},
+		"ua": {
+			"idea": "Означальні речення з’єднують два короткі речення в одне й трапляються майже в кожному тексті НМТ. Українською це «який» або «що», а німецька змінює займенник за родом, числом і відмінком, тому треба бачити і іменник, і все підрядне.",
+			"rules": "Відносний займенник має два зв’язки. З іменником перед ним він узгоджується в роді та числі. Зі своїм реченням узгоджується відмінком: він може бути підметом, прямим чи непрямим додатком або стояти після прийменника. Речення відокремлюють комами, а відмінюване дієслово йде в кінець. Порівняйте: «Ein Buch, das gut ist» (книжка, яка добра) та «ein Buch, das ich lese» (книжка, яку я читаю). У першому реченні das є підметом, у другому додатком, хоча форма однакова, бо в середньому роді Nominativ і Akkusativ збігаються. У чоловічому роді різницю видно: der проти den.",
+			"method": "Nominativ (називний): der (чоловічий рід), die (жіночий), das (середній), die (множина). Akkusativ (знахідний): den, die, das, die. Dativ (давальний): dem, der, dem, denen. Genitiv (родовий, «чий»): dessen, deren, dessen, deren. Прийменник стоїть перед займенником і визначає його відмінок: der Freund, mit dem ich spiele (друг, з яким я граю); die Stadt, in der ich wohne (місто, у якому я живу); das Thema, über das wir sprechen (тема, про яку ми говоримо). Деякі дієслова вимагають Dativ (helfen, danken, gehören): die Kinder, denen ich helfe (діти, яким я допомагаю). Після alles, etwas, nichts уживають was: alles, was ich weiß (усе, що я знаю). Про місце можна сказати wo: die Stadt, wo ich wohne.",
+			"example": "Перший крок: знайдіть іменник і визначте його рід та число. Другий: подивіться в підрядне й запитайте, що там робить займенник. Якщо іншого підмета немає, це зазвичай Nominativ. Якщо є підмет і дієслово, якому потрібен додаток, перевірте, чи воно керує Akkusativ чи Dativ. Третій: якщо є прийменник, відмінок вибирає він. Четвертий: поставте дієслово в кінець.",
+			"mistakes": "Завдання: «Das Mädchen, ___ ich geholfen habe, heißt Oksana». Розв’язання: das Mädchen це середній рід, однина. Дієслово helfen керує Dativ, тому потрібна форма Dativ від das: dem. Спробуйте самі: «Die Lehrerin, ___ wir gefragt haben, war sehr freundlich». (Відповідь: die, бо fragen вимагає Akkusativ.)",
+			"practice": "Не беріть відмінок від іменника в головному реченні. Не забувайте denen у Dativ множини: не «die Kinder, den ich helfe». Не ставте прийменник у кінець: не «die Stadt, die ich in wohne». Відносний займенник не можна пропускати, хоча в англійській це інколи роблять. Пам’ятайте, що Mädchen (дівчинка) граматично середнього роду, тому займенник das. Не плутайте відносний займенник із dass: якщо замість нього можна поставити «який», це das з однією s, а dass означає «що» як сполучник. Кому ставлять перед займенником або перед прийменником, який стоїть перед ним, а якщо головне речення триває далі, то й після підрядного.",
+			"related": "Чотири відмінки: Nominativ, Akkusativ, Dativ, Genitiv (#6); Рід іменників і артиклі der, die, das, ein (#2); Підрядні речення: weil, da, dass, ob (#152)"
+		}
+	}
+}

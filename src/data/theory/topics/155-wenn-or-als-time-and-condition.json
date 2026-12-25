@@ -1,0 +1,52 @@
+{
+	"n": 155,
+	"slug": "155-wenn-or-als-time-and-condition",
+	"title": {
+		"en": "Wenn or als: time and condition",
+		"ua": "Wenn чи als: час і умова"
+	},
+	"short": {
+		"en": "Both wenn and als can mean when. Use als for one event or one period in the past: Als ich klein war, lebte ich in Poltawa. Use wenn for actions that happened again and again in the past, for the present and the future, and for a real condition (if): Wenn es regnet, nehme ich den Bus. In all these clauses the conjugated verb stands at the end.",
+		"ua": "І wenn, і als можуть означати «коли». Als беріть для однієї події або одного періоду в минулому: «Als ich klein war, lebte ich in Poltawa» (коли я був малий, я жив у Полтаві). Wenn беріть для повторюваних дій у минулому, для теперішнього й майбутнього та для реальної умови («якщо»): «Wenn es regnet, nehme ich den Bus». У таких реченнях відмінюване дієслово стоїть у кінці."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "Ukrainian says «коли» for any time and «якщо» for a condition. German chooses between wenn and als, and the question word «коли?» is a third one, wann. This trio is a favorite trap in grammar tasks, including those of the НМТ.",
+			"rules": "Look at how often and when the action happens. A single event or a single stretch of time in the past takes als. Everything else takes wenn: a repeated action, anything now or later, and a condition that can really come true. So one English \"when\" can be two different German words. \"When I came home yesterday, it was dark\" takes als, while \"when I came home late, my mother waited\" takes wenn if this happened many times.",
+			"method": "Als + past: Als Taras nach Hause kam, war niemand da. Als also covers a period of life: Als ich sechs war. Wenn + repeated past, often with immer or jedes Mal (every time): Immer wenn wir in Odesa waren, gingen wir an den Strand. Wenn + present or future: Wenn ich in Lwiw bin, rufe ich dich an. Wenn as if: Wenn du Zeit hast, komm vorbei. Falls also means in case. Wann asks about time, directly or indirectly: Wann beginnt der Film? Ich weiß nicht, wann der Film beginnt. The verb of the wenn or als clause stands at the end. If this clause comes first, the main clause begins with its verb.",
+			"example": "Ask three questions. Is it a question about the time? Then wann. Is it in the past and happened only once, or was it one period? Then als. Otherwise take wenn. Signal words help: einmal, gestern, letzten Sommer often point to als; immer, jedes Mal, oft point to wenn. But read the whole sentence, because a signal word alone does not decide: \"As a child I went to the river every summer\" still begins with Als ich ein Kind war, since childhood was one period.",
+			"mistakes": "Task: choose: \"(Wenn / Als) Iryna zum ersten Mal in Berlin war, hat es geschneit.\" Solution: the first visit happened only once and is in the past, so the answer is als. Then the main clause begins with the verb part hat. Try it: \"Jedes Mal, (wenn / als) er uns besuchte, brachte er Kuchen mit.\" (Answer: wenn.)",
+			"practice": "Do not use wenn for one past event: not \"Wenn ich gestern ankam\" but \"Als ich gestern ankam\". Do not use wann to join two actions: not \"Wann ich komme, rufe ich an\" but \"Wenn ich komme, rufe ich an\". After a first clause do not keep the normal order: \"Wenn es regnet, bleibe ich hier\", not \"ich bleibe\". Unreal conditions use Konjunktiv II and belong to another lesson.",
+			"related": "Clauses with weil, da, dass and ob (#152); Konjunktiv II: wishes and unreal conditions (#129); Präteritum: telling a story in the past (#83)"
+		},
+		"ua": {
+			"idea": "Українською для будь-якого часу кажуть «коли», а для умови «якщо». Німецька вибирає між wenn та als, а для запитання «коли?» має третє слово, wann. Ця трійка є улюбленою пасткою граматичних завдань, зокрема в НМТ.",
+			"rules": "Подивіться, скільки разів і коли відбувається дія. Одна подія або один проміжок часу в минулому потребує als. Усе інше потребує wenn: повторювана дія, усе теперішнє й майбутнє та умова, яка справді може здійснитися. Тому одне українське «коли» може перекладатися по-різному. «Коли я вчора прийшов, було темно» це als, а «коли я приходив пізно, мама чекала» це wenn, бо таке траплялося багато разів.",
+			"method": "Als + минуле: «Als Taras nach Hause kam, war niemand da» (коли Тарас прийшов додому, там нікого не було). Als описує і період життя: «Als ich sechs war» (коли мені було шість). Wenn + повторюване минуле, часто з immer або jedes Mal (щоразу): «Immer wenn wir in Odesa waren, gingen wir an den Strand» (щоразу, коли ми були в Одесі, ми ходили на пляж). Wenn + теперішнє чи майбутнє: «Wenn ich in Lwiw bin, rufe ich dich an» (коли я буду у Львові, я тобі зателефоную). Wenn у значенні «якщо»: «Wenn du Zeit hast, komm vorbei» (якщо матимеш час, заходь). Умову передає і falls (у разі якщо). Wann питає про час, прямо або непрямо: «Wann beginnt der Film?», «Ich weiß nicht, wann der Film beginnt». Дієслово в реченні з wenn чи als стоїть у кінці. Якщо це речення перше, головне починається з дієслова.",
+			"example": "Поставте три запитання. Це запитання про час? Тоді wann. Дія в минулому і сталася лише раз або це був один період? Тоді als. В інших випадках беріть wenn. Допомагають слова-підказки: einmal (одного разу), gestern, letzten Sommer часто вказують на als; immer, jedes Mal, oft вказують на wenn. Але читайте все речення, бо саме слово-підказка ще нічого не вирішує: «у дитинстві я щоліта ходив на річку» все одно починається з Als ich ein Kind war, адже дитинство було одним періодом.",
+			"mistakes": "Завдання: виберіть: «(Wenn / Als) Iryna zum ersten Mal in Berlin war, hat es geschneit». Розв’язання: перший візит був лише раз і в минулому, тому правильно als. Далі головне речення починається з дієслівної частини hat. Спробуйте самі: «Jedes Mal, (wenn / als) er uns besuchte, brachte er Kuchen mit». (Відповідь: wenn.)",
+			"practice": "Не вживайте wenn для однієї минулої події: не «Wenn ich gestern ankam», а «Als ich gestern ankam». Не з’єднуйте дві дії словом wann: не «Wann ich komme, rufe ich an», а «Wenn ich komme, rufe ich an». Якщо підрядне стоїть першим, не залишайте в головному звичайного порядку слів: «Wenn es regnet, bleibe ich hier», а не «ich bleibe». Нереальні умови виражають через Konjunktiv II, це окрема тема.",
+			"related": "Підрядні речення: weil, da, dass, ob (#152); Konjunktiv II: würde, hätte, wäre, könnte (#129); Präteritum: розповідь про минуле (#83)"
+		}
+	}
+}

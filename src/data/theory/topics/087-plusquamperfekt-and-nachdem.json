@@ -1,0 +1,52 @@
+{
+	"n": 87,
+	"slug": "087-plusquamperfekt-and-nachdem",
+	"title": {
+		"en": "Plusquamperfekt and nachdem",
+		"ua": "Plusquamperfekt і nachdem: що було раніше"
+	},
+	"short": {
+		"en": "The Plusquamperfekt shows that one past action happened before another past action. It is formed with hatte or war and the Partizip II: ich hatte gegessen (I had eaten), er war gekommen (he had come). The conjunction nachdem (after) often introduces the earlier action: Nachdem ich gegessen hatte, ging ich spazieren (After I had eaten, I went for a walk). The earlier action takes the Plusquamperfekt, the later one the Präteritum.",
+		"ua": "Plusquamperfekt показує, що одна минула дія відбулася раніше за іншу. Його утворюють із hatte або war та Partizip II: «ich hatte gegessen» (я вже поїв тоді), «er war gekommen» (він уже прийшов тоді). Раніша дія часто стоїть у реченні зі сполучником nachdem (після того як): «Nachdem ich gegessen hatte, ging ich spazieren» (Після того як я поїв, я пішов гуляти). Раніша дія має Plusquamperfekt, пізніша Präteritum."
+	},
+	"labels": {
+		"en": [
+			"Why it matters",
+			"Core idea",
+			"Key facts and terms",
+			"How to apply it",
+			"Worked example",
+			"Limits and common mistakes",
+			"Related theories"
+		],
+		"ua": [
+			"Навіщо це знати",
+			"Основна ідея",
+			"Ключові факти та поняття",
+			"Як застосувати",
+			"Розв’язаний приклад",
+			"Межі застосування та типові помилки",
+			"Пов’язані теорії"
+		]
+	},
+	"full": {
+		"en": {
+			"idea": "When you tell a story, events are not always named in the order in which they happened. Ukrainian shows the order with the verb aspect and words such as «вже» or «перед тим», while German has a special tense for it, the Plusquamperfekt (past perfect). Reading tasks often ask what happened first.",
+			"rules": "There is a point in the past, and something had already happened before that point. The point itself is told in the Präteritum or the Perfekt, the earlier action in the Plusquamperfekt: Als wir ankamen, hatte der Film schon begonnen (When we arrived, the film had already begun). The film began first, we arrived later.",
+			"method": "The Plusquamperfekt is the Präteritum of haben or sein (hatte, hattest, hatte, hatten, hattet, hatten; war, warst, war, waren, wart, waren) plus the Partizip II. The auxiliary is chosen as in the Perfekt: ich hatte gelesen, ich war gefahren, ich war aufgestanden, ich war geblieben. Nachdem (after) starts a subordinate clause, so the finite verb goes to the end: nachdem er gefrühstückt hatte. If that clause comes first, the main clause starts with its verb: Nachdem er gefrühstückt hatte, fuhr er zur Schule. Bevor (before) and während (while) are also conjunctions with the verb at the end. With them the two clauses usually have the same tense: Bevor ich schlief, las ich. Während ich kochte, spielte mein Bruder. With nachdem the tenses differ, and that is normal: the nachdem clause takes one step back. In a story the earlier action can also stand without nachdem: Ich war müde. Ich hatte schlecht geschlafen (I was tired. I had slept badly).",
+			"example": "First find the two actions and ask which one happened earlier. Put the earlier one in the Plusquamperfekt and the later one in the Präteritum. Then choose hatte or war by the verb. Last, check the word order: in the nachdem clause the form of hatte or war is the very last word, after the Partizip II. Words such as schon (already) or noch nicht (not yet) often signal that two moments are being compared.",
+			"mistakes": "Task: choose the right forms: \"Nachdem Olena die Aufgabe (gelöst hatte / löste), (ging / war gegangen) sie nach Hause.\" Solution: first she solved the task, then she went home. The earlier action stands in the nachdem clause and needs the Plusquamperfekt: gelöst hatte. The later action is in the Präteritum: ging. Answer: gelöst hatte; ging. Try it: \"Als ich aufstand, (war / hatte) meine Mutter schon zur Arbeit gefahren.\" (Answer: war.)",
+			"practice": "Do not use the Plusquamperfekt for a single past action with nothing to compare it with: say Gestern war ich in Lwiw, not Gestern war ich in Lwiw gewesen. Do not mix up nachdem (conjunction, with a verb) and nach (preposition, with a noun): nach dem Essen, but nachdem wir gegessen hatten. Do not confuse it with danach (after that), which stands in a main clause. In everyday speech about the present or future, nachdem may go with the Perfekt, and the main clause then has the Präsens or future: Nachdem ich gegessen habe, gehe ich los.",
+			"related": "Perfekt with haben or sein (#80); Präteritum: telling a story in the past (#83); Wenn or als: time and condition (#155)"
+		},
+		"ua": {
+			"idea": "Коли ми щось розповідаємо, події не завжди називаємо в тому порядку, в якому вони відбулися. Українська показує послідовність видом дієслова та словами «вже», «перед тим», а німецька має для цього окремий час, Plusquamperfekt (давноминулий). У завданнях з читання часто треба зрозуміти, що було спочатку.",
+			"rules": "Є певний момент у минулому, і щось сталося ще до нього. Сам момент передають Präteritum або Perfekt, а ранішу дію Plusquamperfekt: «Als wir ankamen, hatte der Film schon begonnen» (Коли ми приїхали, фільм уже почався). Спочатку почався фільм, а потім приїхали ми.",
+			"method": "Plusquamperfekt складається з Präteritum дієслова haben або sein (hatte, hattest, hatte, hatten, hattet, hatten; war, warst, war, waren, wart, waren) та Partizip II. Допоміжне дієслово вибирають так само, як у Perfekt: «ich hatte gelesen», «ich war gefahren», «ich war aufgestanden», «ich war geblieben». Nachdem (після того як) починає підрядне речення, тому відмінюване дієслово стоїть у кінці: «nachdem er gefrühstückt hatte». Якщо підрядне речення перше, головне починається з дієслова: «Nachdem er gefrühstückt hatte, fuhr er zur Schule». Bevor (перш ніж) і während (поки, під час того як) теж сполучники, після яких дієслово стоїть у кінці. З ними обидві частини зазвичай мають той самий час: «Bevor ich schlief, las ich», «Während ich kochte, spielte mein Bruder». З nachdem час у двох частинах різний, і це нормально: частина з nachdem показує крок назад. У розповіді про те саме минуле можна також назвати ранішу дію без nachdem: «Ich war müde. Ich hatte schlecht geschlafen» (я був утомлений, бо погано спав).",
+			"example": "Спочатку знайдіть дві дії та з’ясуйте, яка була раніше. Ранішу поставте в Plusquamperfekt, пізнішу в Präteritum. Потім виберіть hatte чи war за дієсловом. Наостанок перевірте порядок слів: у реченні з nachdem форма hatte або war стоїть останньою, після Partizip II. Якщо в тексті є schon (уже) або noch nicht (ще не), це часто підказка, що треба порівняти два моменти.",
+			"mistakes": "Завдання: виберіть правильні форми: «Nachdem Olena die Aufgabe (gelöst hatte / löste), (ging / war gegangen) sie nach Hause». Розв’язання: спочатку вона розв’язала задачу, а потім пішла додому. Раніша дія стоїть у реченні з nachdem і потребує Plusquamperfekt: gelöst hatte. Пізніша має Präteritum: ging. Відповідь: gelöst hatte; ging. Спробуйте самі: «Als ich aufstand, (war / hatte) meine Mutter schon zur Arbeit gefahren». (Відповідь: war.)",
+			"practice": "Не вживайте Plusquamperfekt для однієї минулої дії, яку немає з чим порівняти: правильно «Gestern war ich in Lwiw», а не «Gestern war ich in Lwiw gewesen». Не плутайте nachdem (сполучник, потрібне дієслово) і nach (прийменник, потрібен іменник): «nach dem Essen», але «nachdem wir gegessen hatten». Не плутайте його також зі словом danach (після цього), яке стоїть у головному реченні. Коли йдеться про теперішнє чи майбутнє, nachdem може вживатися з Perfekt, а головне речення має Präsens або майбутній час: «Nachdem ich gegessen habe, gehe ich los».",
+			"related": "Perfekt: haben чи sein (#80); Präteritum: розповідь про минуле (#83); Wenn чи als: час і умова (#155)"
+		}
+	}
+}
